@@ -2,7 +2,7 @@
    WILDSTYLE  ::  a graffiti paste-up for Obsidian
    Neon crew colours sprayed on a night wall, or slapped on chrome paper.
 
-   Wildstyle for Obsidian 1.0.0. Copyright (c) 2026 HexRelic.
+   Wildstyle for Obsidian 1.0.1. Copyright (c) 2026 HexRelic.
    MIT License: see LICENSE next to this file.
    Colours: palette/palette.json in https://github.com/HexRelic/wildstyle
    The Wildstyle name and logo are not covered by the license (TRADEMARKS.md).
@@ -97,6 +97,7 @@ body {
   --gf-slap-y: 5px;
   --gf-pane-radius: var(--radius-l);
   --gf-pane-gap: 9px;
+  --gf-pane-top: 6px;
 
   --input-radius: var(--radius-m);
   --button-radius: var(--radius-m);
@@ -737,6 +738,12 @@ body {
   letter-spacing: var(--gf-tracking-ui);
 }
 
+/* The window buttons sit on the tab bar itself, without a box of their own */
+.is-hidden-frameless:not(.is-fullscreen) .titlebar-button-container.mod-right,
+.is-hidden-frameless:not(.is-fullscreen).is-focused .titlebar-button-container.mod-right {
+  background-color: transparent;
+}
+
 .titlebar-button:hover {
   background-color: rgba(var(--gf-magenta-rgb), 0.22);
   color: var(--gf-text);
@@ -812,7 +819,7 @@ body {
 /* --- splits: the paste-up ----------------------------------------------- */
 
 .workspace-split.mod-root {
-  padding: 6px var(--gf-pane-gap) var(--gf-pane-gap) 6px;
+  padding: var(--gf-pane-top) var(--gf-pane-gap) var(--gf-pane-gap) 6px;
 }
 
 .workspace-split.mod-root .workspace-tabs {
@@ -894,10 +901,36 @@ body {
    Inactive tabs are unpainted. The active tab is a sticker slapped forward.
    ========================================================================== */
 
+/* Obsidian places the window buttons on its own, centred in the default tab bar,
+   so the icons here must keep the default heights to stay level with them. That is
+   why only 1px of the 2px line is border. */
 .workspace-tab-header-container {
   background-color: var(--gf-night);
-  border-bottom: 2px solid var(--gf-line);
-  padding-top: 4px;
+  border-bottom: 1px solid var(--gf-line);
+  box-shadow: inset 0 -1px 0 0 var(--gf-line);
+}
+
+/* The note panes start --gf-pane-top lower than the sidebars: take that off the
+   height of their tab bar, and lift what's in it back to the level of the rest. */
+.workspace-split.mod-root .workspace-tabs.mod-top > .workspace-tab-header-container {
+  height: calc(var(--header-height) - var(--gf-pane-top));
+}
+
+.workspace-split.mod-root .workspace-tabs.mod-top > .workspace-tab-header-container > * {
+  margin-top: calc(-1 * var(--gf-pane-top));
+}
+
+.workspace-split.mod-root .workspace-tabs.mod-top:not(.mod-stacked)
+  > .workspace-tab-header-container > .workspace-tab-header-container-inner {
+  margin-top: 0;
+}
+
+/* On macOS Obsidian fixes this one to the window, outside the pane */
+.mod-macos.is-hidden-frameless:not(.is-popout-window, .is-mobile)
+  .workspace-split.mod-root .workspace-tabs.mod-top > .workspace-tab-header-container
+  > .sidebar-toggle-button.mod-secondary {
+  margin-top: 0;
+  background-color: transparent;
 }
 
 .workspace-tab-header {
@@ -978,7 +1011,6 @@ body {
 .workspace-split.mod-left-split .workspace-tab-header-container,
 .workspace-split.mod-right-split .workspace-tab-header-container {
   background-color: transparent;
-  border-bottom: 2px solid var(--gf-line);
 }
 
 .workspace-split.mod-left-split .workspace-tab-header.is-active,
@@ -2661,6 +2693,7 @@ body.gf-quiet { --gf-texture-strength: 0.55; --gf-slap-strength: 0.6; }
 /* Mobile has no chassis to seat a pane in: revert insets, radii and slaps. */
 .is-mobile {
   --gf-pane-gap: 0px;
+  --gf-pane-top: 0px;
   --gf-slap-strength: 0;
   --gf-pane-radius: 0px;
   --file-margins: 20px 16px 40px 16px;

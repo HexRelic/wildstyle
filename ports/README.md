@@ -108,7 +108,7 @@ If you want to write one, read [docs/PORTING.md](../docs/PORTING.md) first.
 
 | Port | Mark | Checked how |
 | --- | --- | --- |
-| [Obsidian](obsidian/) | ✅ finished, 1.0.0 | see its [README](obsidian/README.md) |
+| [Obsidian](obsidian/) | ✅ finished, 1.0.1 | see its [README](obsidian/README.md) |
 | [Vim](vim/) | 🟢 loaded | `:colorscheme` in Vim, both schemes |
 | [Neovim](neovim/) | 🟢 loaded | `:colorscheme` in Neovim, both schemes |
 | [VS Code and VSCodium](vscode/) | 🟡 format checked | the files read as valid JSON, TOML, YAML, XML or INI |
