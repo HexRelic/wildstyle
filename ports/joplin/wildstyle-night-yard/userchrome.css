@@ -1,0 +1,398 @@
+/* Wildstyle Night Yard for Joplin. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+/* Layout: Starfield for Joplin, by the same author, in Wildstyle's colours. */
+/* ===========================================================================
+   Starfield for Joplin: userchrome.css (the app itself)
+   NASA-punk flight manual. Void chrome, dim cards, one lit surface.
+
+   Joplin paints most of its UI with inline React styles derived from
+   themeStyle(), so nearly everything here needs !important to win. The
+   token block is the only place a colour is written; every rule below
+   refers to a token.
+
+   Pair with the Joplin dark theme (Settings > Appearance > Theme: Dark).
+   Starting from the light theme leaves inline colours this file does not
+   reach.
+   =========================================================================== */
+
+:root {
+  /* surfaces */
+  --sf-void: #080b1a;
+  --sf-card: #0f1533;
+  --sf-panel: #0b1026;
+  --sf-well: #141b3f;
+  --sf-line: #2e3b78;
+  --sf-ring: #4655a8;
+
+  /* type */
+  --sf-text: #f2f5ff;
+  --sf-dim: #c2c8e4;
+  --sf-faint: #8892c4;
+
+  /* ornament */
+  --sf-accent: #c6ff3d;
+  --sf-accent-deep: #c6ff3d;
+  --sf-on-accent: #0b1026;
+  --sf-gold: #ff3d9e;
+  --sf-navy: #2a3570;
+  --sf-crimson: #ff3d9e;
+  --sf-blue: #5b8cff;
+  --sf-green: #c6ff3d;
+
+  /* geometry */
+  --sf-pane-radius: 12px;
+  --sf-row-radius: 999px;
+  --sf-item-radius: 8px;
+  --sf-hair: 1px;
+  --sf-rail: 3px;
+
+  /* Joplin's own variables. Components that use var() pick these up
+     directly; the ones that use inline styles are handled by the rules
+     further down. Names are camelCaseToDash of the Theme interface keys. */
+  --joplin-background-color: var(--sf-panel);
+  --joplin-background-color2: var(--sf-void);
+  --joplin-background-color3: var(--sf-card);
+  --joplin-background-color4: var(--sf-well);
+  --joplin-background-color5: var(--sf-well);
+  --joplin-background-color-hover3: var(--sf-well);
+  --joplin-background-color-transparent: rgba(11, 16, 38, 0.85);
+  --joplin-color: var(--sf-text);
+  --joplin-color2: var(--sf-dim);
+  --joplin-color3: var(--sf-dim);
+  --joplin-color4: var(--sf-faint);
+  --joplin-color5: var(--sf-text);
+  --joplin-color-faded: var(--sf-faint);
+  --joplin-color-bright2: var(--sf-text);
+  --joplin-color-error: var(--sf-crimson);
+  --joplin-color-warn: var(--sf-gold);
+  --joplin-color-correct: var(--sf-green);
+  --joplin-divider-color: var(--sf-line);
+  --joplin-selected-color: var(--sf-well);
+  --joplin-selected-color2: var(--sf-well);
+  --joplin-raised-background-color: var(--sf-well);
+  --joplin-raised-color: var(--sf-text);
+  --joplin-odd-background-color: var(--sf-card);
+  --joplin-table-background-color: var(--sf-card);
+  --joplin-header-background-color: var(--sf-void);
+  --joplin-url-color: var(--sf-accent-deep);
+  --joplin-code-color: var(--sf-gold);
+  --joplin-code-background-color: var(--sf-card);
+  --joplin-code-border-color: var(--sf-line);
+  --joplin-highlighted-color: var(--sf-gold);
+  --joplin-search-marker-background-color: var(--sf-gold);
+  --joplin-search-marker-color: var(--sf-on-accent);
+  --joplin-text-selection-color: rgba(42, 53, 112, 0.45);
+  --joplin-warning-background-color: var(--sf-gold);
+  --joplin-destructive-color: var(--sf-crimson);
+}
+
+/* --------------------------------------------------------------- the void */
+
+body,
+#react-root,
+.app,
+#joplin-container-content {
+  background-color: var(--sf-void) !important;
+  color: var(--sf-text) !important;
+}
+
+/* -------------------------------------------------------- the seated panes
+   Joplin's ResizableLayout positions every pane absolutely with computed
+   pixel sizes, so a real gutter cannot be added without breaking the
+   layout. The cards are seated with a radius and an inset ring instead,
+   neither of which occupies space. */
+
+.resizableLayoutItem {
+  border-radius: var(--sf-pane-radius) !important;
+  overflow: hidden !important;
+}
+
+.rli-sideBar,
+.rli-noteList,
+.sidebar {
+  background-color: var(--sf-card) !important;
+  color: var(--sf-dim) !important;
+  box-shadow: inset 0 0 0 var(--sf-hair) var(--sf-line) !important;
+}
+
+.rli-editor {
+  background-color: var(--sf-panel) !important;
+  box-shadow: inset 0 0 0 var(--sf-hair) var(--sf-ring) !important;
+  position: relative !important;
+}
+
+/* the 4-stripe ribbon, seated on the lit pane and nothing else */
+.rli-editor::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--sf-rail);
+  z-index: 10;
+  pointer-events: none;
+  background: linear-gradient(
+    to right,
+    var(--sf-navy) 0 25%,
+    var(--sf-gold) 25% 50%,
+    var(--sf-accent) 50% 75%,
+    var(--sf-crimson) 75% 100%
+  );
+}
+
+.rli-chatPanel {
+  background-color: var(--sf-card) !important;
+  box-shadow: inset 0 0 0 var(--sf-hair) var(--sf-line) !important;
+}
+
+/* ------------------------------------------------------------- side bar */
+
+.sidebar a,
+.sidebar span,
+.sidebar div {
+  color: var(--sf-dim) !important;
+}
+
+.sidebar .list-item-container,
+.sidebar .list-item {
+  border-radius: var(--sf-row-radius) !important;
+}
+
+.sidebar .list-item-container:hover {
+  background-color: var(--sf-well) !important;
+}
+
+.sidebar .list-item-container.selected,
+.sidebar .list-item-container[class*="selected"] {
+  background-color: var(--sf-well) !important;
+  box-shadow: inset var(--sf-rail) 0 0 0 var(--sf-gold) !important;
+}
+
+.sidebar .list-item-container.selected a,
+.sidebar .list-item-container.selected span {
+  color: var(--sf-text) !important;
+}
+
+/* ------------------------------------------------------------ note list */
+
+.rli-noteList .content {
+  border-radius: var(--sf-row-radius) !important;
+  color: var(--sf-dim) !important;
+}
+
+.rli-noteList .content:hover {
+  background-color: var(--sf-well) !important;
+}
+
+.rli-noteList .content.-selected {
+  background-color: var(--sf-well) !important;
+  color: var(--sf-text) !important;
+  box-shadow: inset var(--sf-rail) 0 0 0 var(--sf-accent) !important;
+}
+
+.rli-noteList .content .title {
+  color: inherit !important;
+}
+
+.rli-noteList .content.-completed .title {
+  color: var(--sf-faint) !important;
+  text-decoration: line-through !important;
+}
+
+.rli-noteList .content.-shared .title {
+  color: var(--sf-blue) !important;
+}
+
+.rli-noteList .content.-published .title {
+  color: var(--sf-green) !important;
+}
+
+.rli-noteList .content .checkbox,
+.rli-noteList .content input[type="checkbox"] {
+  accent-color: var(--sf-accent) !important;
+}
+
+.rli-noteList .pie {
+  color: var(--sf-faint) !important;
+}
+
+.rli-noteList .pie.-complete {
+  color: var(--sf-green) !important;
+}
+
+/* note list header: new note buttons and the search and sort row */
+
+.new-note-todo-buttons {
+  background-color: transparent !important;
+}
+
+.new-note-button,
+.new-todo-button {
+  background-color: var(--sf-accent) !important;
+  color: var(--sf-on-accent) !important;
+  border: none !important;
+  border-radius: var(--sf-row-radius) !important;
+  font-weight: 600 !important;
+}
+
+.new-note-button:hover,
+.new-todo-button:hover {
+  background-color: var(--sf-accent-deep) !important;
+}
+
+.search-and-sort,
+.sort-order-field-button,
+.sort-order-reverse-button {
+  background-color: transparent !important;
+  color: var(--sf-dim) !important;
+  border-radius: var(--sf-item-radius) !important;
+}
+
+.sort-order-field-button:hover,
+.sort-order-reverse-button:hover {
+  background-color: var(--sf-well) !important;
+}
+
+/* ---------------------------------------------------------------- editor */
+
+.note-title-wrapper {
+  background-color: var(--sf-panel) !important;
+  border-bottom: var(--sf-hair) solid var(--sf-line) !important;
+}
+
+.title-input {
+  background-color: transparent !important;
+  color: var(--sf-text) !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.02em !important;
+  border: none !important;
+}
+
+.note-title-info-group,
+.updated-time-label {
+  color: var(--sf-faint) !important;
+}
+
+/* CodeMirror 6 markdown editor (Joplin's editor package is @codemirror 6.x) */
+
+.cm-editor {
+  background-color: var(--sf-panel) !important;
+  color: var(--sf-text) !important;
+}
+
+.cm-editor.cm-focused {
+  outline: none !important;
+}
+
+.cm-scroller,
+.cm-content {
+  background-color: var(--sf-panel) !important;
+}
+
+.cm-gutters {
+  background-color: var(--sf-panel) !important;
+  color: var(--sf-faint) !important;
+  border-right: var(--sf-hair) solid var(--sf-line) !important;
+}
+
+.cm-activeLine {
+  background-color: var(--sf-well) !important;
+}
+
+.cm-activeLineGutter {
+  background-color: var(--sf-well) !important;
+  color: var(--sf-gold) !important;
+}
+
+.cm-cursor,
+.cm-dropCursor {
+  border-left-color: var(--sf-accent) !important;
+}
+
+.cm-selectionBackground,
+.cm-editor ::selection {
+  background-color: rgba(42, 53, 112, 0.45) !important;
+}
+
+.cm-searchMatch {
+  background-color: rgba(255, 61, 158, 0.28) !important;
+}
+
+.cm-searchMatch.cm-searchMatch-selected {
+  background-color: var(--sf-accent) !important;
+  color: var(--sf-on-accent) !important;
+}
+
+.cm-panels {
+  background-color: var(--sf-well) !important;
+  color: var(--sf-text) !important;
+  border-color: var(--sf-line) !important;
+}
+
+.cm-tooltip,
+.cm-tooltip-autocomplete {
+  background-color: var(--sf-well) !important;
+  color: var(--sf-text) !important;
+  border: var(--sf-hair) solid var(--sf-line) !important;
+  border-radius: var(--sf-item-radius) !important;
+}
+
+.cm-tooltip-autocomplete ul li[aria-selected] {
+  background-color: var(--sf-navy) !important;
+  color: var(--sf-text) !important;
+}
+
+/* --------------------------------------------------- controls and inputs */
+
+input[type="text"],
+input[type="search"],
+input[type="password"],
+textarea,
+select {
+  background-color: var(--sf-well) !important;
+  color: var(--sf-text) !important;
+  border: var(--sf-hair) solid var(--sf-line) !important;
+  border-radius: var(--sf-item-radius) !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--sf-faint) !important;
+}
+
+button {
+  border-radius: var(--sf-item-radius) !important;
+}
+
+a {
+  color: var(--sf-accent-deep) !important;
+}
+
+hr {
+  border-color: var(--sf-line) !important;
+}
+
+/* ------------------------------------------------------------ scrollbars */
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--sf-ring);
+  border-radius: var(--sf-row-radius);
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--sf-accent);
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}

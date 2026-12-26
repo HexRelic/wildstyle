@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Wildstyle Night Yard
+Description=The train yard and a ring of paint dots
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/wildstyle-night-yard
+ScriptFile=/usr/share/plymouth/themes/wildstyle-night-yard/wildstyle-night-yard.script

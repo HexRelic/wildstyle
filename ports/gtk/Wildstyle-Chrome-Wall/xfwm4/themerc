@@ -1,0 +1,25 @@
+# Wildstyle Chrome Wall for Xfwm4. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+button_offset=6
+button_spacing=2
+full_width_title=true
+title_alignment=center
+title_horizontal_offset=8
+title_vertical_offset_active=0
+title_vertical_offset_inactive=0
+title_shadow_active=false
+title_shadow_inactive=false
+show_app_icon=true
+maximized_offset=0
+active_text_color=#14183a
+inactive_text_color=#464f80
+active_border_color=#446900
+inactive_border_color=#c6cfec
+active_color_1=#e9edfb
+active_color_2=#e9edfb
+inactive_color_1=#f0f3fd
+inactive_color_2=#f0f3fd
+shadow_delta_x=0
+shadow_delta_y=-4
+shadow_delta_width=0
+shadow_delta_height=0
+shadow_opacity=55

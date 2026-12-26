@@ -1,0 +1,12 @@
+[/]
+foreground-color='#14183a'
+background-color='#f7f9ff'
+palette=['#14183a', '#b3005e', '#446900', '#7e5a00', '#2549c9', '#6b2ecf', '#08657b', '#464f80', '#5a6394', '#b23a00', '#0a6e4a', '#d19a00', '#3160e8', '#7a34e0', '#0fa3b8', '#0b1026']
+bold-color-same-as-fg=true
+cursor-colors-set=true
+cursor-background-color='#e00077'
+cursor-foreground-color='#f7f9ff'
+highlight-colors-set=true
+highlight-background-color='#d7f59a'
+highlight-foreground-color='#14183a'
+use-theme-colors=false

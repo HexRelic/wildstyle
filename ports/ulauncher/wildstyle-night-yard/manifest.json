@@ -1,0 +1,12 @@
+{
+  "manifest_version": "1",
+  "name": "wildstyle-night-yard",
+  "display_name": "Wildstyle Night Yard",
+  "extend_theme": null,
+  "css_file": "theme.css",
+  "css_file_gtk_3.20+": "theme.css",
+  "matched_text_hl_colors": {
+    "when_selected": "#05070f",
+    "when_not_selected": "#c6ff3d"
+  }
+}

@@ -1,0 +1,839 @@
+/* Wildstyle Chrome Wall for Joplin. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+/* Layout: Starfield for Joplin, by the same author, in Wildstyle's colours. */
+/* ===========================================================================
+   Starfield for Joplin: userstyle.css (rendered note viewer, and printing)
+
+   Scope: Joplin uses this single file for the Markdown viewer AND for PDF /
+   HTML export and printing. Every screen colour therefore lives under
+   @media screen or is neutralised in the @media print branch at the bottom.
+
+   CHANGES IN THIS REVISION
+   1. Surface is now token driven. The previous build hardcoded
+        body, #rendered-md { background:#22282E; color:#D8D3C9 }
+      inside @media screen. That defeated the token system: under
+      prefers-color-scheme:light the tokens flipped to the bone palette but
+      the surface stayed dark, so headings, code and tables rendered light
+      ink on a dark ground. Dark is now the default and the surface follows
+      --sf-read / --sf-text.
+   2. Mode control block (MODE section below): dark is unconditional unless
+      you keep the LIGHT AUTO block.
+   3. GitHub-style alerts / callouts, mkdocs-style admonitions, and inline
+      tag chips are now themed.
+   4. kbd, ins/del, sub/sup, footnotes, definition lists and abbr picked up
+      palette roles so nothing falls back to Joplin's own note style.
+
+   PLUGIN DEPENDENCIES (Joplin ships none of these natively)
+   - Callouts     -> "Markdown Alerts and Formatting Commands" (bwat47),
+                     which renders via markdown-it-github-alerts and emits
+                     .markdown-alert / .markdown-alert-title /
+                     .markdown-alert-<type>.
+   - Admonitions  -> "Admonition markdown extension" (maxnegro), !!! fences,
+                     mkdocs-material class shape .admonition/.admonition-title.
+   - Inline tags  -> "Inline Tag Navigator" (alondmnt), which wraps matched
+                     tags in .itags-search-renderedTag plus a --hash / --at /
+                     --plus / --slash modifier.
+   Sections for a plugin you do not have are inert. Nothing breaks.
+
+   COLOR-MIX: the tinted fills below use color-mix(), Chromium 111+. Joplin
+   3.x is well past that. A flat fallback fill is declared first in each rule
+   so an older build degrades to a solid card instead of transparent.
+   =========================================================================== */
+
+/* ============================================================ MODE CONTROL
+
+   Default: DARK, always, regardless of OS and regardless of the Joplin
+   theme dropdown. This is the "dark mode for the rendering" behaviour.
+
+   To get automatic light/dark instead, KEEP the LIGHT AUTO block further
+   down. To pin dark permanently, DELETE or comment out that whole block.
+
+   Caveat, stated plainly: I could not verify whether Joplin's note viewer
+   webview reports prefers-color-scheme from the OS or from Joplin's own
+   theme setting (Electron exposes both behaviours depending on whether the
+   host sets nativeTheme.themeSource). If you pin Joplin to Dark but your
+   desktop is Light and the viewer goes bone-coloured, that answers the
+   question: delete the LIGHT AUTO block.
+   =========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------ dark tokens */
+  --sf-void: #dee2f1;
+  --sf-card: #e9edfb;
+  --sf-panel: #f7f9ff;
+  --sf-well: #e1e7f8;
+  --sf-line: #c6cfec;
+  --sf-text: #14183a;
+  --sf-dim: #2a315a;
+  --sf-faint: #464f80;
+  --sf-accent: #446900;
+  --sf-accent-deep: #446900;
+  --sf-on-accent: #ffffff;
+  --sf-gold: #b3005e;
+  --sf-navy: #d7f59a;
+  --sf-blue: #2549c9;
+  --sf-crimson: #b3005e;
+  --sf-green: #446900;
+  --sf-cyan: #08657b;
+  --sf-plum: #6b2ecf;
+
+  /* Reading surface. --sf-void is the flight-deck black. Set this to
+     var(--sf-well) to restore the lighter #23282D ground the previous
+     build used, or var(--sf-card) for a slightly seated look. */
+  --sf-read: var(--sf-void);
+
+  --sf-round: 1;
+  --sf-pane-radius: calc(12px * var(--sf-round));
+  --sf-item-radius: calc(8px * var(--sf-round));
+  --sf-chip-radius: calc(4px * var(--sf-round));
+  --sf-hair: 1px;
+  --sf-rail: 3px;
+  --sf-tracking-display: 0.14em;
+  --sf-glow-strength: 0.5;
+  --sf-measure: 46rem;
+
+  /* Tint strengths for callout fills and tag chips. */
+  --sf-tint: 13%;
+  --sf-tint-strong: 24%;
+}
+
+/* ---------------------------------------------------- LIGHT AUTO: OFF ----
+   DISABLED. Your Joplin viewer reports prefers-color-scheme: light even
+   with the app pinned to a dark theme, so this block was hijacking the
+   surface and turning the note white. It stays commented out.
+
+   Do not re-enable unless you have confirmed in Help > Toggle Developer
+   Tools that the viewer's media query actually tracks the app theme.
+   Printing is handled by the @media print branch at the bottom of this
+   file, not by this block, so nothing on paper depends on it.
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --sf-void: #dee2f1;
+    --sf-card: #e9edfb;
+    --sf-panel: #f7f9ff;
+    --sf-well: #e1e7f8;
+    --sf-line: #c6cfec;
+    --sf-text: #14183a;
+    --sf-dim: #2a315a;
+    --sf-faint: #464f80;
+    --sf-accent: #446900;
+    --sf-accent-deep: #446900;
+    --sf-on-accent: #ffffff;
+    --sf-gold: #b3005e;
+    --sf-navy: #d7f59a;
+    --sf-blue: #2549c9;
+    --sf-crimson: #b3005e;
+    --sf-green: #446900;
+    --sf-cyan: #08657b;
+    --sf-plum: #6b2ecf;
+
+    --sf-read: var(--sf-panel);
+    --sf-tint: 10%;
+    --sf-tint-strong: 18%;
+  }
+}
+*/
+
+/* --------------------------------------------------------------- SURFACE
+   !important is required: Joplin injects its own note style derived from the
+   app theme onto body and the content container. An author !important beats
+   both that stylesheet and any inline non-important declaration. */
+
+@media screen {
+  html,
+  body,
+  #rendered-md,
+  #joplin-container-content {
+    /* Literal first, token second. If a custom property ever fails to
+       resolve the declaration is dropped, not defaulted, and you get the
+       browser's white. The literal is #dee2f1, the value of --sf-void. */
+    background-color: #dee2f1 !important;
+    background-color: var(--sf-read, #dee2f1) !important;
+    color: #14183a !important;
+    color: var(--sf-text, #14183a) !important;
+  }
+
+  ::selection {
+    background-color: var(--sf-navy);
+    color: var(--sf-text);
+  }
+
+  /* Joplin's viewer scrollbar, so the gutter is not stock grey. */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--sf-line);
+    border-radius: var(--sf-chip-radius);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--sf-faint);
+  }
+}
+
+#rendered-md {
+  max-width: var(--sf-measure);
+  margin: 0 auto;
+  padding: 1.6rem 2rem 6rem;
+  line-height: 1.65;
+}
+
+/* --------------------------------------------------------------- headings
+   H1 uppercase with display tracking, H2 on a gold rail. Same ornament
+   roles as the Obsidian theme. */
+
+#rendered-md h1 {
+  color: var(--sf-text);
+  font-size: 1.9em;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: var(--sf-tracking-display);
+  border-bottom: var(--sf-hair) solid var(--sf-line);
+  padding-bottom: 0.3em;
+  margin-top: 1.2em;
+}
+
+#rendered-md h2 {
+  color: var(--sf-accent-deep);
+  font-size: 1.45em;
+  font-weight: 650;
+  border-left: var(--sf-rail) solid var(--sf-gold);
+  padding-left: 0.55em;
+  margin-top: 1.6em;
+}
+
+#rendered-md h3 {
+  color: var(--sf-gold);
+  font-size: 1.2em;
+}
+
+#rendered-md h4 {
+  color: var(--sf-blue);
+}
+
+#rendered-md h5 {
+  color: var(--sf-dim);
+}
+
+#rendered-md h6 {
+  color: var(--sf-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.85em;
+}
+
+/* ----------------------------------------------------------------- inline */
+
+#rendered-md a {
+  color: var(--sf-accent-deep);
+  text-decoration-color: var(--sf-line);
+  text-underline-offset: 2px;
+}
+
+#rendered-md a:hover {
+  color: var(--sf-accent);
+}
+
+#rendered-md strong {
+  color: var(--sf-text);
+  font-weight: 700;
+}
+
+#rendered-md em {
+  color: var(--sf-dim);
+}
+
+#rendered-md mark,
+#rendered-md .highlighted-keyword {
+  background-color: var(--sf-gold);
+  color: var(--sf-on-accent);
+  border-radius: var(--sf-chip-radius);
+  padding: 0 0.25em;
+}
+
+/* ==text== / ++insert++ / ~~strike~~ / sub / sup: Joplin renders all of
+   these, so give each a distinct role rather than leaving them to default. */
+
+#rendered-md ins,
+#rendered-md u {
+  color: var(--sf-green);
+  text-decoration: underline;
+  text-decoration-color: var(--sf-green);
+  text-underline-offset: 2px;
+}
+
+#rendered-md del,
+#rendered-md s {
+  color: var(--sf-faint);
+  text-decoration-color: var(--sf-crimson);
+}
+
+#rendered-md sub,
+#rendered-md sup {
+  color: var(--sf-plum);
+  font-size: 0.75em;
+}
+
+#rendered-md abbr[title] {
+  border-bottom: 1px dotted var(--sf-cyan);
+  text-decoration: none;
+  cursor: help;
+}
+
+#rendered-md kbd {
+  background-color: var(--sf-well);
+  color: var(--sf-text);
+  border: var(--sf-hair) solid var(--sf-line);
+  border-bottom-width: 2px;
+  border-radius: var(--sf-chip-radius);
+  padding: 0.05em 0.4em;
+  font-size: 0.85em;
+  font-family: inherit;
+}
+
+/* ------------------------------------------------------------------- code */
+
+#rendered-md .inline-code,
+#rendered-md code {
+  background-color: var(--sf-card);
+  color: var(--sf-gold);
+  border: var(--sf-hair) solid var(--sf-line);
+  border-radius: var(--sf-chip-radius);
+  padding: 0.1em 0.35em;
+  font-size: 0.9em;
+}
+
+#rendered-md pre {
+  background-color: var(--sf-card) !important;
+  border: var(--sf-hair) solid var(--sf-line);
+  border-radius: var(--sf-item-radius);
+  padding: 0.9em 1.1em;
+  overflow: auto;
+}
+
+@media screen {
+  #rendered-md pre {
+    box-shadow: 0 0 calc(18px * var(--sf-glow-strength))
+      rgba(68, 105, 0, calc(0.18 * var(--sf-glow-strength)));
+  }
+}
+
+#rendered-md pre code,
+#rendered-md pre .hljs {
+  background: transparent !important;
+  border: none;
+  padding: 0;
+  color: var(--sf-text);
+}
+
+/* highlight.js token roles: six hues, nothing else */
+#rendered-md .hljs-comment,
+#rendered-md .hljs-quote {
+  color: var(--sf-faint);
+  font-style: italic;
+}
+
+#rendered-md .hljs-string,
+#rendered-md .hljs-attr,
+#rendered-md .hljs-attribute {
+  color: var(--sf-gold);
+}
+
+#rendered-md .hljs-keyword,
+#rendered-md .hljs-selector-tag,
+#rendered-md .hljs-literal,
+#rendered-md .hljs-built_in {
+  color: var(--sf-accent-deep);
+}
+
+#rendered-md .hljs-title,
+#rendered-md .hljs-function,
+#rendered-md .hljs-section {
+  color: var(--sf-blue);
+}
+
+#rendered-md .hljs-type,
+#rendered-md .hljs-class,
+#rendered-md .hljs-name {
+  color: var(--sf-cyan);
+}
+
+#rendered-md .hljs-number,
+#rendered-md .hljs-symbol,
+#rendered-md .hljs-meta {
+  color: var(--sf-plum);
+}
+
+#rendered-md .hljs-deletion,
+#rendered-md .hljs-regexp {
+  color: var(--sf-crimson);
+}
+
+#rendered-md .hljs-addition {
+  color: var(--sf-green);
+}
+
+/* ------------------------------------------------------------- structures */
+
+#rendered-md blockquote {
+  border-left: var(--sf-rail) solid var(--sf-gold);
+  background-color: var(--sf-card);
+  color: var(--sf-dim);
+  margin-left: 0;
+  padding: 0.4em 1em;
+  border-radius: 0 var(--sf-item-radius) var(--sf-item-radius) 0;
+}
+
+#rendered-md .joplin-table-wrapper {
+  border-radius: var(--sf-item-radius);
+  overflow: hidden;
+  border: var(--sf-hair) solid var(--sf-line);
+}
+
+#rendered-md table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+#rendered-md th {
+  background-color: var(--sf-well);
+  color: var(--sf-text);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.85em;
+  border-bottom: var(--sf-hair) solid var(--sf-line);
+}
+
+#rendered-md td,
+#rendered-md th {
+  border: var(--sf-hair) solid var(--sf-line);
+  padding: 0.45em 0.7em;
+}
+
+#rendered-md tr:nth-child(even) td {
+  background-color: var(--sf-card);
+}
+
+/* hr is the 4-stripe ribbon */
+#rendered-md hr {
+  height: var(--sf-rail);
+  border: none;
+  margin: 2em 0;
+  border-radius: var(--sf-chip-radius);
+  background: linear-gradient(
+    to right,
+    var(--sf-navy) 0 25%,
+    var(--sf-gold) 25% 50%,
+    var(--sf-accent) 50% 75%,
+    var(--sf-crimson) 75% 100%
+  );
+}
+
+/* Definition lists */
+#rendered-md dt {
+  color: var(--sf-gold);
+  font-weight: 650;
+  margin-top: 0.8em;
+}
+
+#rendered-md dd {
+  color: var(--sf-dim);
+  border-left: var(--sf-hair) solid var(--sf-line);
+  margin-left: 0.4em;
+  padding-left: 0.9em;
+}
+
+/* Footnotes (markdown-it-footnote class shape) */
+#rendered-md .footnotes {
+  color: var(--sf-dim);
+  font-size: 0.92em;
+  border-top: var(--sf-hair) solid var(--sf-line);
+  margin-top: 2.5em;
+  padding-top: 0.5em;
+}
+
+#rendered-md .footnotes-sep {
+  display: none;
+}
+
+#rendered-md .footnote-ref a,
+#rendered-md .footnote-backref {
+  color: var(--sf-cyan);
+  text-decoration: none;
+}
+
+#rendered-md .footnote-item:target {
+  background-color: var(--sf-well);
+  border-radius: var(--sf-chip-radius);
+}
+
+/* ------------------------------------------------------------- checkboxes */
+
+#rendered-md input[type="checkbox"] {
+  accent-color: var(--sf-accent);
+  margin-right: 0.4em;
+}
+
+#rendered-md .checkbox-label-checked {
+  color: var(--sf-faint);
+  text-decoration: line-through;
+}
+
+/* ==========================================================================
+   CALLOUTS: GitHub-style alerts
+   Markup (markdown-it-github-alerts):
+     <div class="markdown-alert markdown-alert-note">
+       <p class="markdown-alert-title"><svg class="octicon">…</svg>Note</p>
+       <p>body</p>
+     </div>
+   Some renderers emit <blockquote class="markdown-alert …"> instead. The
+   .markdown-alert selector below is (1,1,0) and therefore outranks the
+   (1,0,1) blockquote rule above in either case.
+
+   Each type only sets --sf-hue. The base rule does the rest, so adding a
+   custom type is one line.
+   ========================================================================== */
+
+#rendered-md .markdown-alert {
+  --sf-hue: var(--sf-faint);
+  background-color: var(--sf-card);
+  background-color: color-mix(in srgb, var(--sf-hue) var(--sf-tint), var(--sf-card));
+  border: var(--sf-hair) solid var(--sf-line);
+  border-left: var(--sf-rail) solid var(--sf-hue);
+  border-radius: 0 var(--sf-item-radius) var(--sf-item-radius) 0;
+  color: var(--sf-text);
+  margin: 1.1em 0;
+  padding: 0.75em 1em;
+}
+
+#rendered-md .markdown-alert > :first-child {
+  margin-top: 0;
+}
+
+#rendered-md .markdown-alert > :last-child {
+  margin-bottom: 0;
+}
+
+#rendered-md .markdown-alert p {
+  color: var(--sf-dim);
+}
+
+#rendered-md .markdown-alert .markdown-alert-title {
+  display: flex;
+  align-items: center;
+  gap: 0.45em;
+  color: var(--sf-hue);
+  font-weight: 700;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 0.4em;
+}
+
+#rendered-md .markdown-alert .markdown-alert-title svg,
+#rendered-md .markdown-alert .markdown-alert-title .octicon {
+  fill: currentColor;
+  color: currentColor;
+  flex: 0 0 auto;
+}
+
+/* Code and links inside a callout pick up the callout hue. */
+#rendered-md .markdown-alert code,
+#rendered-md .markdown-alert .inline-code {
+  background-color: color-mix(in srgb, var(--sf-hue) var(--sf-tint), var(--sf-void));
+  border-color: color-mix(in srgb, var(--sf-hue) 30%, var(--sf-line));
+}
+
+#rendered-md .markdown-alert a {
+  color: var(--sf-hue);
+  text-decoration-color: color-mix(in srgb, var(--sf-hue) 45%, transparent);
+}
+
+/* ------------------------------------------------------- alert type hues
+   The 15 types below are the set supported by the bwat47 Joplin plugin.
+   Palette assignment: blue = neutral information, cyan = structure or
+   process, green = affirmative, gold = caution, orange = act on this,
+   crimson = failure or hazard, plum = open question, faint = quotation. */
+
+#rendered-md .markdown-alert-note      { --sf-hue: var(--sf-blue); }
+#rendered-md .markdown-alert-info      { --sf-hue: var(--sf-blue); }
+#rendered-md .markdown-alert-abstract  { --sf-hue: var(--sf-cyan); }
+#rendered-md .markdown-alert-todo      { --sf-hue: var(--sf-cyan); }
+#rendered-md .markdown-alert-tip       { --sf-hue: var(--sf-green); }
+#rendered-md .markdown-alert-success   { --sf-hue: var(--sf-green); }
+#rendered-md .markdown-alert-important { --sf-hue: var(--sf-accent); }
+#rendered-md .markdown-alert-warning   { --sf-hue: var(--sf-gold); }
+#rendered-md .markdown-alert-caution   { --sf-hue: var(--sf-accent); }
+#rendered-md .markdown-alert-danger    { --sf-hue: var(--sf-crimson); }
+#rendered-md .markdown-alert-failure   { --sf-hue: var(--sf-crimson); }
+#rendered-md .markdown-alert-bug       { --sf-hue: var(--sf-crimson); }
+#rendered-md .markdown-alert-question  { --sf-hue: var(--sf-plum); }
+#rendered-md .markdown-alert-example   { --sf-hue: var(--sf-plum); }
+#rendered-md .markdown-alert-quote     { --sf-hue: var(--sf-faint); }
+
+/* Danger and failure get the 4-stripe rail treatment reduced to one hard
+   crimson bar plus a faint outer glow: the loudest thing in the document. */
+@media screen {
+  #rendered-md .markdown-alert-danger,
+  #rendered-md .markdown-alert-failure {
+    box-shadow: 0 0 calc(16px * var(--sf-glow-strength))
+      rgba(179, 0, 94, calc(0.22 * var(--sf-glow-strength)));
+  }
+}
+
+/* ==========================================================================
+   ADMONITIONS: "Admonition markdown extension" plugin (!!! fences).
+   Class shape is mkdocs-material / python-markdown:
+     <div class="admonition warning"><p class="admonition-title">…</p>…</div>
+   Recalled from the mkdocs-material convention, not verified against the
+   plugin's shipped CSS. If your admonitions render unstyled, open the
+   viewer devtools (Help > Toggle Developer Tools) and check the emitted
+   class names against this block.
+   ========================================================================== */
+
+#rendered-md .admonition {
+  --sf-hue: var(--sf-faint);
+  background-color: var(--sf-card);
+  background-color: color-mix(in srgb, var(--sf-hue) var(--sf-tint), var(--sf-card));
+  border: var(--sf-hair) solid var(--sf-line);
+  border-left: var(--sf-rail) solid var(--sf-hue);
+  border-radius: 0 var(--sf-item-radius) var(--sf-item-radius) 0;
+  color: var(--sf-text);
+  margin: 1.1em 0;
+  padding: 0.75em 1em;
+}
+
+#rendered-md .admonition > :first-child {
+  margin-top: 0;
+}
+
+#rendered-md .admonition > :last-child {
+  margin-bottom: 0;
+}
+
+#rendered-md .admonition p {
+  color: var(--sf-dim);
+}
+
+#rendered-md .admonition .admonition-title {
+  color: var(--sf-hue);
+  font-weight: 700;
+  font-size: 0.9em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 0.4em;
+  background: transparent;
+}
+
+#rendered-md .admonition.note,
+#rendered-md .admonition.info       { --sf-hue: var(--sf-blue); }
+#rendered-md .admonition.abstract,
+#rendered-md .admonition.summary,
+#rendered-md .admonition.tldr,
+#rendered-md .admonition.todo       { --sf-hue: var(--sf-cyan); }
+#rendered-md .admonition.tip,
+#rendered-md .admonition.hint,
+#rendered-md .admonition.success,
+#rendered-md .admonition.check,
+#rendered-md .admonition.done       { --sf-hue: var(--sf-green); }
+#rendered-md .admonition.warning,
+#rendered-md .admonition.attention  { --sf-hue: var(--sf-gold); }
+#rendered-md .admonition.caution,
+#rendered-md .admonition.important  { --sf-hue: var(--sf-accent); }
+#rendered-md .admonition.danger,
+#rendered-md .admonition.error,
+#rendered-md .admonition.failure,
+#rendered-md .admonition.fail,
+#rendered-md .admonition.bug        { --sf-hue: var(--sf-crimson); }
+#rendered-md .admonition.question,
+#rendered-md .admonition.help,
+#rendered-md .admonition.faq,
+#rendered-md .admonition.example    { --sf-hue: var(--sf-plum); }
+#rendered-md .admonition.quote,
+#rendered-md .admonition.cite       { --sf-hue: var(--sf-faint); }
+
+/* ==========================================================================
+   INLINE TAGS: "Inline Tag Navigator" plugin.
+   The viewer wraps each matched token in .itags-search-renderedTag and adds
+   a modifier for the sigil: --hash (#), --at (@), --plus (+), --slash (//),
+   and --<char> for anything else configured.
+
+   Rendered as a seated chip so a paragraph of tags reads as a strip of
+   instrument labels rather than coloured words.
+   ========================================================================== */
+
+#rendered-md .itags-search-renderedTag {
+  --sf-hue: var(--sf-accent);
+  background-color: var(--sf-well);
+  background-color: color-mix(in srgb, var(--sf-hue) var(--sf-tint-strong), var(--sf-card));
+  color: var(--sf-hue);
+  border: var(--sf-hair) solid color-mix(in srgb, var(--sf-hue) 40%, var(--sf-line));
+  border-radius: var(--sf-chip-radius);
+  padding: 0.05em 0.45em;
+  margin: 0 0.1em;
+  font-size: 0.88em;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+#rendered-md .itags-search-renderedTag:hover {
+  background-color: color-mix(in srgb, var(--sf-hue) 38%, var(--sf-card));
+  border-color: var(--sf-hue);
+  cursor: pointer;
+}
+
+/* Sigil roles: # topic, @ person, + project, // context. */
+#rendered-md .itags-search-renderedTag--hash  { --sf-hue: var(--sf-accent); }
+#rendered-md .itags-search-renderedTag--at    { --sf-hue: var(--sf-blue); }
+#rendered-md .itags-search-renderedTag--plus  { --sf-hue: var(--sf-green); }
+#rendered-md .itags-search-renderedTag--slash { --sf-hue: var(--sf-cyan); }
+
+/* Any other sigil the plugin generates a modifier for falls back to plum.
+   The :not() chain excludes the four named modifiers explicitly, so this
+   rule cannot collide with them regardless of source order. */
+#rendered-md [class*="itags-search-renderedTag--"]:not(.itags-search-renderedTag--hash):not(.itags-search-renderedTag--at):not(.itags-search-renderedTag--plus):not(.itags-search-renderedTag--slash) {
+  --sf-hue: var(--sf-plum);
+}
+
+/* Joplin's own note-level tags are chrome, not rendered markup, so they are
+   styled in userchrome.css, not here. */
+
+/* ------------------------------------------------------- mermaid and katex */
+
+#rendered-md .mermaid {
+  background-color: var(--sf-card);
+  border: var(--sf-hair) solid var(--sf-line);
+  border-radius: var(--sf-item-radius);
+  padding: 0.8em;
+}
+
+#rendered-md .mermaid .label,
+#rendered-md .mermaid text {
+  fill: var(--sf-text) !important;
+  color: var(--sf-text) !important;
+}
+
+#rendered-md .mermaid rect.basic.label-container,
+#rendered-md .mermaid .node rect {
+  fill: var(--sf-well) !important;
+  stroke: var(--sf-gold) !important;
+  rx: var(--sf-item-radius);
+  ry: var(--sf-item-radius);
+}
+
+#rendered-md .mermaid .edgePath path,
+#rendered-md .mermaid path.path {
+  stroke: var(--sf-faint) !important;
+}
+
+#rendered-md .mermaid .cluster rect {
+  fill: var(--sf-card) !important;
+  stroke: var(--sf-line) !important;
+}
+
+#rendered-md .mermaid .edgeLabel,
+#rendered-md .mermaid .edgeLabel rect {
+  fill: var(--sf-card) !important;
+  background-color: var(--sf-card) !important;
+  color: var(--sf-dim) !important;
+}
+
+#rendered-md .katex {
+  color: var(--sf-text);
+}
+
+/* ------------------------------------------------------------- print safe
+   userstyle.css is also the print and PDF-export stylesheet. Never send the
+   void to a printer: fall back to ink on paper, keep the ornament as thin
+   rules, and keep callout semantics legible as a labelled left bar. */
+
+@media print {
+  body,
+  #rendered-md,
+  #rendered-md pre,
+  #rendered-md blockquote,
+  #rendered-md th,
+  #rendered-md tr:nth-child(even) td,
+  #rendered-md .mermaid,
+  #rendered-md code,
+  #rendered-md .inline-code,
+  #rendered-md kbd,
+  #rendered-md .markdown-alert,
+  #rendered-md .markdown-alert code,
+  #rendered-md .admonition,
+  #rendered-md .itags-search-renderedTag,
+  #rendered-md .footnote-item:target {
+    background: #ffffff !important;
+    color: #111111 !important;
+    box-shadow: none !important;
+  }
+
+  #rendered-md h1,
+  #rendered-md h2,
+  #rendered-md h3,
+  #rendered-md h4,
+  #rendered-md h5,
+  #rendered-md h6,
+  #rendered-md strong,
+  #rendered-md em,
+  #rendered-md a,
+  #rendered-md dt,
+  #rendered-md dd,
+  #rendered-md ins,
+  #rendered-md del,
+  #rendered-md sub,
+  #rendered-md sup,
+  #rendered-md .markdown-alert p,
+  #rendered-md .admonition p,
+  #rendered-md .markdown-alert-title,
+  #rendered-md .admonition-title {
+    color: #111111 !important;
+  }
+
+  #rendered-md .markdown-alert-title svg,
+  #rendered-md .markdown-alert-title .octicon {
+    fill: #111111 !important;
+  }
+
+  #rendered-md mark,
+  #rendered-md .highlighted-keyword {
+    background: transparent !important;
+    color: #111111 !important;
+    border-bottom: 2px solid #999999;
+  }
+
+  #rendered-md hr {
+    background: #999999 !important;
+    height: 1px;
+  }
+
+  #rendered-md h2 {
+    border-left-color: #999999;
+  }
+
+  /* Callouts keep their structure on paper: solid left bar, uppercase
+     label, no fill. Type is carried by the label text, not by colour. */
+  #rendered-md .markdown-alert,
+  #rendered-md .admonition {
+    border: 1px solid #cccccc !important;
+    border-left: 3px solid #666666 !important;
+    page-break-inside: avoid;
+  }
+
+  #rendered-md .itags-search-renderedTag {
+    border: 1px solid #999999 !important;
+    font-weight: 600;
+  }
+
+  #rendered-md pre,
+  #rendered-md table,
+  #rendered-md .mermaid {
+    page-break-inside: avoid;
+  }
+}

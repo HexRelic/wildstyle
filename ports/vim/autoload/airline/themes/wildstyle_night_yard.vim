@@ -1,0 +1,19 @@
+" Wildstyle Night Yard for Vim (airline). Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+let g:airline#themes#wildstyle_night_yard#palette = {}
+let s:normal_a = ['#080b1a', '#c6ff3d', 0, 2]
+let g:airline#themes#wildstyle_night_yard#palette.normal = airline#themes#generate_color_map(s:normal_a, ['#f2f5ff', '#141b3f', 15, 0], ['#8892c4', '#0f1533', 12, 0])
+let g:airline#themes#wildstyle_night_yard#palette.normal_modified = { 'airline_c': ['#ffd84d', '#0f1533', 3, 0, ''] }
+let s:insert_a = ['#080b1a', '#c6ff3d', 0, 2]
+let g:airline#themes#wildstyle_night_yard#palette.insert = airline#themes#generate_color_map(s:insert_a, ['#f2f5ff', '#141b3f', 15, 0], ['#8892c4', '#0f1533', 12, 0])
+let g:airline#themes#wildstyle_night_yard#palette.insert_modified = { 'airline_c': ['#ffd84d', '#0f1533', 3, 0, ''] }
+let s:visual_a = ['#080b1a', '#a45cff', 0, 5]
+let g:airline#themes#wildstyle_night_yard#palette.visual = airline#themes#generate_color_map(s:visual_a, ['#f2f5ff', '#141b3f', 15, 0], ['#8892c4', '#0f1533', 12, 0])
+let g:airline#themes#wildstyle_night_yard#palette.visual_modified = { 'airline_c': ['#ffd84d', '#0f1533', 3, 0, ''] }
+let s:replace_a = ['#080b1a', '#ff3d9e', 0, 1]
+let g:airline#themes#wildstyle_night_yard#palette.replace = airline#themes#generate_color_map(s:replace_a, ['#f2f5ff', '#141b3f', 15, 0], ['#8892c4', '#0f1533', 12, 0])
+let g:airline#themes#wildstyle_night_yard#palette.replace_modified = { 'airline_c': ['#ffd84d', '#0f1533', 3, 0, ''] }
+let s:terminal_a = ['#080b1a', '#22e6f2', 0, 6]
+let g:airline#themes#wildstyle_night_yard#palette.terminal = airline#themes#generate_color_map(s:terminal_a, ['#f2f5ff', '#141b3f', 15, 0], ['#8892c4', '#0f1533', 12, 0])
+let g:airline#themes#wildstyle_night_yard#palette.terminal_modified = { 'airline_c': ['#ffd84d', '#0f1533', 3, 0, ''] }
+let g:airline#themes#wildstyle_night_yard#palette.inactive = airline#themes#generate_color_map(['#8892c4', '#0f1533', 12, 0], ['#8892c4', '#0f1533', 12, 0], ['#8892c4', '#0f1533', 12, 0])
+let g:airline#themes#wildstyle_night_yard#palette.accents = { 'red': ['#ff3d9e', '', 1, ''] }

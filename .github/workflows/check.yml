@@ -1,0 +1,31 @@
+# Checks the palette and the ports on every push and pull request.
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  palette:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: generated files are up to date
+        run: python3 tools/palette.py build --check
+      - name: contrast floors
+        run: python3 tools/palette.py contrast
+      - name: Obsidian port matches the palette
+        run: python3 tools/palette.py check ports/obsidian/theme.css
+      - name: every port is complete, parses, stays off the network and keeps to the palette
+        run: python3 tools/palette.py ports
+      - name: shell ports have no syntax errors
+        run: |
+          for f in ports/bash/*.bash ports/bash-it/*/*.bash ports/fzf/*.sh ports/eza/*.sh ports/neofetch/*.conf; do
+            bash -n "$f"
+          done

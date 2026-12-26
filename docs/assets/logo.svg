@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Wildstyle">
+  <title>Wildstyle</title>
+  <g transform="translate(0,0) scale(1)">
+    <path d="M94,36 H216 Q236,36 236,56 V170 Q236,236 170,236 H64 Q36,236 36,208 V94 Q36,36 94,36 Z" fill="#FF3D9E" stroke="#05070F" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M80,22 H202 Q222,22 222,42 V156 Q222,222 156,222 H50 Q22,222 22,194 V80 Q22,22 80,22 Z" fill="#C6FF3D" stroke="#05070F" stroke-width="7" stroke-linejoin="round"/>
+    <polygon points="59.2,75.9 92,75.9 106,143 118.5,100.9 137.2,100.9 149.7,143 163.7,75.9 196.5,75.9 171.5,178.9 140.3,178.9 127.8,135.2 115.4,178.9 84.2,178.9" fill="#0B1026" stroke="#0B1026" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

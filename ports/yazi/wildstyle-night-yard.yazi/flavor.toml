@@ -1,0 +1,157 @@
+# Wildstyle Night Yard for Yazi. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+[mgr]
+cwd = { fg = "#ff3d9e", bold = true }
+hovered = { fg = "#f2f5ff", bg = "#2a3570", bold = true }
+preview_hovered = { bg = "#141b3f" }
+find_keyword = { fg = "#ffd84d", bold = true, italic = true }
+find_position = { fg = "#a45cff", bg = "reset", bold = true }
+symlink_target = { fg = "#8892c4", italic = true }
+marker_copied = { fg = "#c6ff3d", bg = "#c6ff3d" }
+marker_cut = { fg = "#ff3d9e", bg = "#ff3d9e" }
+marker_marked = { fg = "#ff3d9e", bg = "#ff3d9e" }
+marker_selected = { fg = "#c6ff3d", bg = "#c6ff3d" }
+tab_active = { fg = "#0b1026", bg = "#c6ff3d", bold = true }
+tab_inactive = { fg = "#8892c4", bg = "#141b3f" }
+count_copied = { fg = "#0b1026", bg = "#c6ff3d" }
+count_cut = { fg = "#0b1026", bg = "#ff3d9e" }
+count_selected = { fg = "#0b1026", bg = "#c6ff3d" }
+border_symbol = "▐"
+border_style = { fg = "#2e3b78" }
+
+[manager]
+cwd = { fg = "#ff3d9e", bold = true }
+hovered = { fg = "#f2f5ff", bg = "#2a3570", bold = true }
+preview_hovered = { bg = "#141b3f" }
+find_keyword = { fg = "#ffd84d", bold = true, italic = true }
+find_position = { fg = "#a45cff", bg = "reset", bold = true }
+symlink_target = { fg = "#8892c4", italic = true }
+marker_copied = { fg = "#c6ff3d", bg = "#c6ff3d" }
+marker_cut = { fg = "#ff3d9e", bg = "#ff3d9e" }
+marker_marked = { fg = "#ff3d9e", bg = "#ff3d9e" }
+marker_selected = { fg = "#c6ff3d", bg = "#c6ff3d" }
+tab_active = { fg = "#0b1026", bg = "#c6ff3d", bold = true }
+tab_inactive = { fg = "#8892c4", bg = "#141b3f" }
+count_copied = { fg = "#0b1026", bg = "#c6ff3d" }
+count_cut = { fg = "#0b1026", bg = "#ff3d9e" }
+count_selected = { fg = "#0b1026", bg = "#c6ff3d" }
+border_symbol = "▐"
+border_style = { fg = "#2e3b78" }
+
+[tabs]
+active = { fg = "#0b1026", bg = "#c6ff3d", bold = true }
+inactive = { fg = "#8892c4", bg = "#141b3f" }
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+[indicator]
+parent = { fg = "#f2f5ff", bg = "#2a3570", bold = true }
+current = { fg = "#f2f5ff", bg = "#2a3570", bold = true }
+preview = { bg = "#141b3f" }
+padding = { open = "", close = "" }
+
+[mode]
+normal_main = { fg = "#0b1026", bg = "#c6ff3d", bold = true }
+normal_alt = { fg = "#c6ff3d", bg = "#141b3f" }
+select_main = { fg = "#000000", bg = "#ff3d9e", bold = true }
+select_alt = { fg = "#ff3d9e", bg = "#141b3f" }
+unset_main = { fg = "#0b1026", bg = "#a45cff", bold = true }
+unset_alt = { fg = "#ab69ff", bg = "#141b3f" }
+
+[status]
+sep_left = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+perm_type = { fg = "#5b8cff" }
+perm_read = { fg = "#ffd84d" }
+perm_write = { fg = "#ff3d9e" }
+perm_exec = { fg = "#c6ff3d" }
+perm_sep = { fg = "#2e3b78" }
+progress_label = { fg = "#f2f5ff", bold = true }
+progress_normal = { fg = "#c6ff3d", bg = "#141b3f" }
+progress_error = { fg = "#ff3d9e", bg = "#141b3f" }
+
+[input]
+border = { fg = "#c6ff3d" }
+border_set = { as = "rounded" }
+title = { fg = "#c6ff3d", bold = true }
+value = { fg = "#f2f5ff" }
+hint = { fg = "#8892c4", italic = true }
+selected = { fg = "#f2f5ff", bg = "#2a3570", bold = true }
+
+[pick]
+border = { fg = "#c6ff3d" }
+border_set = { as = "rounded" }
+active = { fg = "#ff3d9e", bold = true }
+inactive = {}
+
+[confirm]
+border = { fg = "#c6ff3d" }
+border_set = { as = "rounded" }
+title = { fg = "#c6ff3d", bold = true }
+btn_yes = { fg = "#0b1026", bg = "#c6ff3d", bold = true }
+btn_no = { fg = "#f2f5ff", bg = "#141b3f" }
+
+[spot]
+border = { fg = "#c6ff3d" }
+border_set = { as = "rounded" }
+title = { fg = "#c6ff3d", bold = true }
+tbl_col = { fg = "#ff3d9e" }
+tbl_cell = { fg = "#f2f5ff", bg = "#2a3570", bold = true }
+
+[notify]
+border_set = { as = "rounded" }
+title_info = { fg = "#c6ff3d" }
+title_warn = { fg = "#ffd84d" }
+title_error = { fg = "#ff3d9e" }
+
+[cmp]
+border = { fg = "#c6ff3d" }
+border_set = { as = "rounded" }
+active = { fg = "#f2f5ff", bg = "#2a3570", bold = true }
+inactive = {}
+
+[completion]
+border = { fg = "#c6ff3d" }
+
+[tasks]
+border = { fg = "#c6ff3d" }
+border_set = { as = "rounded" }
+title = { fg = "#c6ff3d", bold = true }
+hovered = { fg = "#ff3d9e", bold = true }
+
+[which]
+border = { fg = "#c6ff3d" }
+border_set = { as = "rounded" }
+mask = { bg = "#0f1533" }
+cand = { fg = "#ff3d9e", bold = true }
+rest = { fg = "#8892c4" }
+desc = { fg = "#f2f5ff" }
+separator = " ➤ "
+separator_style = { fg = "#c6ff3d" }
+
+[help]
+border = { fg = "#c6ff3d" }
+border_set = { as = "rounded" }
+chord = { fg = "#ff3d9e" }
+action = { fg = "#f2f5ff" }
+on = { fg = "#ff3d9e" }
+run = { fg = "#c6ff3d" }
+hovered = { fg = "#f2f5ff", bg = "#2a3570", bold = true }
+footer = { fg = "#0b1026", bg = "#f2f5ff" }
+
+[filetype]
+rules = [
+  { mime = "**/image/*", fg = "#ffd84d" },
+  { mime = "**/{audio,video}/*", fg = "#a45cff" },
+  { mime = "**/application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,x-tar,x-bzip*,x-7z-compressed,x-xz,x-rar}", fg = "#ff3d9e" },
+  { mime = "**/application/{pdf,doc,rtf}", fg = "#22e6f2" },
+  { url = "*", name = "*", is = "orphan", fg = "#ff3d9e" },
+  { url = "*", name = "*", is = "exec", fg = "#c6ff3d" },
+  { url = "*/", name = "*/", fg = "#c6ff3d" },
+  { url = "*", name = "*", fg = "#f2f5ff" },
+]
+
+[icon]
+prepend_conds = [
+  { if = "dir & hovered", text = "󰙥", fg = "#f2f5ff" },
+  { if = "dir", text = "󰙥", fg = "#c6ff3d" },
+]

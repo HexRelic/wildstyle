@@ -1,0 +1,16 @@
+/* Wildstyle Night Yard for Wofi. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+window { margin: 0; border: 2px solid #2e3b78; border-radius: 16px;
+         background-color: rgba(11, 16, 38, 1.00); font-family: "Poppins"; font-size: 14px; }
+#input { margin: 10px; padding: 10px 14px; border: none; border-radius: 12px; background-color: #141b3f; color: #f2f5ff; }
+#inner-box, #outer-box { margin: 4px 8px; background: transparent; }
+#scroll { margin-bottom: 8px; }
+#entry { padding: 8px 10px; border-radius: 12px; }
+#entry:selected { background-color: #141b3f; box-shadow: inset 3px 0 #c6ff3d; }
+#text { color: #f2f5ff; margin-left: 8px; }
+#text:selected { color: #c6ff3d; }
+
+window { background: #0f1533; color: #f2f5ff; border: 2px solid #d6dae5; border-radius: 6px 18px 7px 20px; box-shadow: 4px 4px 0 #ff3d9e; }
+#input { background: #141b3f; color: #f2f5ff; border: 2px solid #d6dae5; border-radius: 3px 10px 4px 12px; box-shadow: none; outline: none; }
+#input:focus { box-shadow: 3px 3px 0 #c6ff3d; }
+#entry:selected { background: #c6ff3d; color: #05070f; font-weight: 700; border-radius: 4px 12px 5px 14px; box-shadow: 3px 3px 0 #ff3d9e; }
+#text:selected { color: #05070f; }

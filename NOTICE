@@ -1,0 +1,14 @@
+Wildstyle
+Copyright (c) 2026 HexRelic
+https://github.com/HexRelic/wildstyle
+
+Wildstyle (the palette, the ports, the tools and the documentation) is
+released under the MIT License. The full text is in the LICENSE file; each
+port folder carries its own copy.
+
+The name "Wildstyle", used as the name of this colour scheme and its ports,
+and the Wildstyle logo are not covered by the license. See TRADEMARKS.md.
+
+Wildstyle contains no code, fonts or images by others. Fonts are only named in
+the ports and are resolved from the user's system; see
+THIRD_PARTY_LICENSES.md.

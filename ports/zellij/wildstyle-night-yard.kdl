@@ -1,0 +1,16 @@
+// Wildstyle Night Yard for Zellij. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+themes {
+    wildstyle-night-yard {
+        fg "#f2f5ff"
+        bg "#141b3f"
+        black "#0b1026"
+        red "#ff3d9e"
+        green "#c6ff3d"
+        yellow "#ffd84d"
+        blue "#5b8cff"
+        magenta "#a45cff"
+        cyan "#22e6f2"
+        white "#b9c3e8"
+        orange "#ff7a45"
+    }
+}

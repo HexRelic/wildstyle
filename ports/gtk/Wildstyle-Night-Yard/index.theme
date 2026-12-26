@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Wildstyle-Night-Yard
+Comment=Wildstyle Night Yard: paint, ink and hard shadows
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Wildstyle-Night-Yard
+IconTheme=Wildstyle-Night-Yard
+CursorTheme=Wildstyle-Night-Yard-Cursors
+ButtonLayout=:minimize,maximize,close

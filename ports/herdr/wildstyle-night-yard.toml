@@ -1,0 +1,24 @@
+# Wildstyle Night Yard for herdr. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+[theme.custom]
+accent = "#c6ff3d"
+panel_bg = "reset"
+sidebar_bg = "#0f1533"
+active_row_bg = "#2a3570"
+selection_bg = "#2a3570"
+surface0 = "#141b3f"
+surface1 = "#2f3556"
+surface_dim = "#060813"
+overlay0 = "#8892c4"
+overlay1 = "#adb5d9"
+text = "#f2f5ff"
+subtext0 = "#c8cde7"
+mauve = "#a45cff"
+green = "#c6ff3d"
+yellow = "#ffd84d"
+red = "#ff3d9e"
+blue = "#5b8cff"
+teal = "#22e6f2"
+peach = "#ff7a45"
+
+[ui]
+accent = "#c6ff3d"

@@ -1,0 +1,176 @@
+/* Wildstyle 1.0.0 palette. Generated from palette/palette.json by tools/palette.py: edit the JSON, not this file.
+   MIT License, https://github.com/HexRelic/wildstyle
+
+   Night Yard is the default; [data-wildstyle="chrome-wall"] or a light
+   system preference switches to Chrome Wall. */
+
+:root,
+[data-wildstyle="night-yard"] {
+  color-scheme: dark;
+  --wildstyle-void: #0B1026;
+  --wildstyle-night: #0F1533;
+  --wildstyle-panel: #141B3F;
+  --wildstyle-panel-alt: #1A2350;
+  --wildstyle-elevated: #212C5E;
+  --wildstyle-line: #2E3B78;
+  --wildstyle-line-hot: #4655A8;
+  --wildstyle-ink: #05070F;
+  --wildstyle-shadow: #05070F;
+  --wildstyle-text: #F2F5FF;
+  --wildstyle-text-dim: #B9C3E8;
+  --wildstyle-text-faint: #8892C4;
+  --wildstyle-lime: #C6FF3D;
+  --wildstyle-lime-rule: #C6FF3D;
+  --wildstyle-lime-deep: #C6FF3D;
+  --wildstyle-sun: #FFD84D;
+  --wildstyle-sun-rule: #FFD84D;
+  --wildstyle-sun-deep: #FFD84D;
+  --wildstyle-mint: #3BF0A5;
+  --wildstyle-mint-rule: #3BF0A5;
+  --wildstyle-mint-deep: #3BF0A5;
+  --wildstyle-cyan: #22E6F2;
+  --wildstyle-cyan-rule: #22E6F2;
+  --wildstyle-cyan-deep: #22E6F2;
+  --wildstyle-coral: #FF7A45;
+  --wildstyle-coral-rule: #FF7A45;
+  --wildstyle-coral-deep: #FF7A45;
+  --wildstyle-blue: #5B8CFF;
+  --wildstyle-blue-rule: #5B8CFF;
+  --wildstyle-blue-deep: #5B8CFF;
+  --wildstyle-magenta: #FF3D9E;
+  --wildstyle-magenta-rule: #FF3D9E;
+  --wildstyle-magenta-deep: #FF3D9E;
+  --wildstyle-purple: #A45CFF;
+  --wildstyle-purple-rule: #A45CFF;
+  --wildstyle-purple-deep: #A45CFF;
+  --wildstyle-ansi-0: #1A2350;
+  --wildstyle-ansi-1: #FF3D9E;
+  --wildstyle-ansi-2: #C6FF3D;
+  --wildstyle-ansi-3: #FFD84D;
+  --wildstyle-ansi-4: #5B8CFF;
+  --wildstyle-ansi-5: #A45CFF;
+  --wildstyle-ansi-6: #22E6F2;
+  --wildstyle-ansi-7: #B9C3E8;
+  --wildstyle-ansi-8: #4655A8;
+  --wildstyle-ansi-9: #FF7A45;
+  --wildstyle-ansi-10: #3BF0A5;
+  --wildstyle-ansi-11: #FFE27A;
+  --wildstyle-ansi-12: #8FB0FF;
+  --wildstyle-ansi-13: #C08CFF;
+  --wildstyle-ansi-14: #7DF3FA;
+  --wildstyle-ansi-15: #F2F5FF;
+}
+
+[data-wildstyle="chrome-wall"] {
+  color-scheme: light;
+  --wildstyle-void: #F7F9FF;
+  --wildstyle-night: #E9EDFB;
+  --wildstyle-panel: #EFF2FE;
+  --wildstyle-panel-alt: #E1E7F8;
+  --wildstyle-elevated: #FFFFFF;
+  --wildstyle-line: #C6CFEC;
+  --wildstyle-line-hot: #9EAAD8;
+  --wildstyle-ink: #0B1026;
+  --wildstyle-shadow: #161B42;
+  --wildstyle-text: #14183A;
+  --wildstyle-text-dim: #464F80;
+  --wildstyle-text-faint: #5A6394;
+  --wildstyle-lime: #B6F224;
+  --wildstyle-lime-rule: #7FB400;
+  --wildstyle-lime-deep: #446900;
+  --wildstyle-sun: #FFC91F;
+  --wildstyle-sun-rule: #D19A00;
+  --wildstyle-sun-deep: #7E5A00;
+  --wildstyle-mint: #22DE96;
+  --wildstyle-mint-rule: #10AE73;
+  --wildstyle-mint-deep: #0A6E4A;
+  --wildstyle-cyan: #16D2E0;
+  --wildstyle-cyan-rule: #0FA3B8;
+  --wildstyle-cyan-deep: #08657B;
+  --wildstyle-coral: #FF6524;
+  --wildstyle-coral-rule: #E64A00;
+  --wildstyle-coral-deep: #B23A00;
+  --wildstyle-blue: #3F72FF;
+  --wildstyle-blue-rule: #3160E8;
+  --wildstyle-blue-deep: #2549C9;
+  --wildstyle-magenta: #FF2E93;
+  --wildstyle-magenta-rule: #E00077;
+  --wildstyle-magenta-deep: #B3005E;
+  --wildstyle-purple: #8E42F5;
+  --wildstyle-purple-rule: #7A34E0;
+  --wildstyle-purple-deep: #6B2ECF;
+  --wildstyle-ansi-0: #14183A;
+  --wildstyle-ansi-1: #B3005E;
+  --wildstyle-ansi-2: #446900;
+  --wildstyle-ansi-3: #7E5A00;
+  --wildstyle-ansi-4: #2549C9;
+  --wildstyle-ansi-5: #6B2ECF;
+  --wildstyle-ansi-6: #08657B;
+  --wildstyle-ansi-7: #464F80;
+  --wildstyle-ansi-8: #5A6394;
+  --wildstyle-ansi-9: #B23A00;
+  --wildstyle-ansi-10: #0A6E4A;
+  --wildstyle-ansi-11: #D19A00;
+  --wildstyle-ansi-12: #3160E8;
+  --wildstyle-ansi-13: #7A34E0;
+  --wildstyle-ansi-14: #0FA3B8;
+  --wildstyle-ansi-15: #0B1026;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-wildstyle]) {
+    color-scheme: light;
+    --wildstyle-void: #F7F9FF;
+    --wildstyle-night: #E9EDFB;
+    --wildstyle-panel: #EFF2FE;
+    --wildstyle-panel-alt: #E1E7F8;
+    --wildstyle-elevated: #FFFFFF;
+    --wildstyle-line: #C6CFEC;
+    --wildstyle-line-hot: #9EAAD8;
+    --wildstyle-ink: #0B1026;
+    --wildstyle-shadow: #161B42;
+    --wildstyle-text: #14183A;
+    --wildstyle-text-dim: #464F80;
+    --wildstyle-text-faint: #5A6394;
+    --wildstyle-lime: #B6F224;
+    --wildstyle-lime-rule: #7FB400;
+    --wildstyle-lime-deep: #446900;
+    --wildstyle-sun: #FFC91F;
+    --wildstyle-sun-rule: #D19A00;
+    --wildstyle-sun-deep: #7E5A00;
+    --wildstyle-mint: #22DE96;
+    --wildstyle-mint-rule: #10AE73;
+    --wildstyle-mint-deep: #0A6E4A;
+    --wildstyle-cyan: #16D2E0;
+    --wildstyle-cyan-rule: #0FA3B8;
+    --wildstyle-cyan-deep: #08657B;
+    --wildstyle-coral: #FF6524;
+    --wildstyle-coral-rule: #E64A00;
+    --wildstyle-coral-deep: #B23A00;
+    --wildstyle-blue: #3F72FF;
+    --wildstyle-blue-rule: #3160E8;
+    --wildstyle-blue-deep: #2549C9;
+    --wildstyle-magenta: #FF2E93;
+    --wildstyle-magenta-rule: #E00077;
+    --wildstyle-magenta-deep: #B3005E;
+    --wildstyle-purple: #8E42F5;
+    --wildstyle-purple-rule: #7A34E0;
+    --wildstyle-purple-deep: #6B2ECF;
+    --wildstyle-ansi-0: #14183A;
+    --wildstyle-ansi-1: #B3005E;
+    --wildstyle-ansi-2: #446900;
+    --wildstyle-ansi-3: #7E5A00;
+    --wildstyle-ansi-4: #2549C9;
+    --wildstyle-ansi-5: #6B2ECF;
+    --wildstyle-ansi-6: #08657B;
+    --wildstyle-ansi-7: #464F80;
+    --wildstyle-ansi-8: #5A6394;
+    --wildstyle-ansi-9: #B23A00;
+    --wildstyle-ansi-10: #0A6E4A;
+    --wildstyle-ansi-11: #D19A00;
+    --wildstyle-ansi-12: #3160E8;
+    --wildstyle-ansi-13: #7A34E0;
+    --wildstyle-ansi-14: #0FA3B8;
+    --wildstyle-ansi-15: #0B1026;
+  }
+}

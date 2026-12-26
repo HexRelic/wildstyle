@@ -1,0 +1,26 @@
+# Wildstyle Chrome Wall for WezTerm. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+[metadata]
+name = "Wildstyle Chrome Wall"
+
+[colors]
+foreground = "#14183a"
+background = "#f7f9ff"
+cursor_bg = "#e00077"
+cursor_border = "#e00077"
+cursor_fg = "#f7f9ff"
+selection_bg = "#d7f59a"
+selection_fg = "#14183a"
+split = "#c6cfec"
+ansi = ["#14183a", "#b3005e", "#446900", "#7e5a00", "#2549c9", "#6b2ecf", "#08657b", "#464f80"]
+brights = ["#5a6394", "#b23a00", "#0a6e4a", "#d19a00", "#3160e8", "#7a34e0", "#0fa3b8", "#0b1026"]
+
+[colors.tab_bar]
+background = "#e9edfb"
+
+[colors.tab_bar.active_tab]
+bg_color = "#446900"
+fg_color = "#ffffff"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#e1e7f8"
+fg_color = "#464f80"

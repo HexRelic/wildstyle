@@ -1,0 +1,53 @@
+{
+  "id": "wildstyle-chrome-wall",
+  "display_name": "Wildstyle Chrome Wall",
+  "fg": "#14183a",
+  "bg": "#f7f9ff",
+  "cursor": "#e00077",
+  "black": "#14183a",
+  "bright_black": "#5a6394",
+  "red": "#b3005e",
+  "bright_red": "#b23a00",
+  "green": "#446900",
+  "bright_green": "#0a6e4a",
+  "yellow": "#7e5a00",
+  "bright_yellow": "#d19a00",
+  "blue": "#2549c9",
+  "bright_blue": "#3160e8",
+  "purple": "#6b2ecf",
+  "bright_purple": "#7a34e0",
+  "cyan": "#08657b",
+  "bright_cyan": "#0fa3b8",
+  "white": "#464f80",
+  "bright_white": "#0b1026",
+  "chrome": {
+    "accent": "#446900",
+    "accent_bright": "#b3005e",
+    "success": "#446900",
+    "warning": "#7e5a00",
+    "error": "#b3005e",
+    "info": "#2549c9",
+    "canvas": "#f7f9ff",
+    "panel": "#e9edfb",
+    "card": "#e1e7f8",
+    "surface": "#e1e7f8",
+    "rule": "#c6cfec",
+    "border": {
+      "unfocused": "#c6cfec",
+      "copy": "#7e5a00",
+      "multifocus": "#b3005e"
+    },
+    "status": {
+      "attention": "#7e5a00",
+      "busy": "#b3005e"
+    },
+    "dots": {
+      "close": "#b3005e",
+      "minimize": "#7e5a00",
+      "zoom": "#446900"
+    },
+    "dock": {
+      "ground": "#e9edfb"
+    }
+  }
+}

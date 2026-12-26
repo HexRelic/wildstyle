@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Wildstyle-Chrome-Wall
+Comment=Wildstyle Chrome Wall: paint, ink and hard shadows
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Wildstyle-Chrome-Wall
+IconTheme=Wildstyle-Chrome-Wall
+CursorTheme=Wildstyle-Chrome-Wall-Cursors
+ButtonLayout=:minimize,maximize,close

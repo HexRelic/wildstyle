@@ -1,0 +1,53 @@
+/* Wildstyle Chrome Wall for Waybar. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+@define-color ws_bg #f7f9ff;
+@define-color ws_bg_alt #e9edfb;
+@define-color ws_surface #e1e7f8;
+@define-color ws_border #c6cfec;
+@define-color ws_fg #14183a;
+@define-color ws_muted #464f80;
+@define-color ws_accent #446900;
+@define-color ws_accent2 #b3005e;
+@define-color ws_accent_fg #ffffff;
+@define-color ws_red #b3005e;
+@define-color ws_green #446900;
+@define-color ws_yellow #7e5a00;
+@define-color ws_blue #2549c9;
+@define-color ws_magenta #6b2ecf;
+@define-color ws_cyan #08657b;
+@define-color ws_orange #b23a00;
+@define-color ws_ink #0b1026;
+@define-color ws_line_hot #9eaad8;
+
+* {
+    font-family: "Poppins", "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Font Awesome 6 Free",
+                 "Font Awesome 6 Brands", "FontAwesome", sans-serif;
+    font-size: 13px;
+    min-height: 0;
+    border: none;
+    border-radius: 0;
+}
+tooltip { background: @ws_bg_alt; border: 1px solid @ws_border; border-radius: 12px; }
+tooltip label { color: @ws_fg; }
+#workspaces button { color: @ws_muted; padding: 0 9px; margin: 3px 2px; border-radius: 10px; background: transparent; }
+#workspaces button:hover { background: alpha(@ws_accent, 0.15); color: @ws_fg; box-shadow: none; }
+#workspaces button.active, #workspaces button.focused { color: @ws_accent_fg; background: @ws_accent; }
+#workspaces button.urgent { color: @ws_bg; background: @ws_red; }
+#clock, #battery, #cpu, #memory, #temperature, #backlight, #network, #pulseaudio, #wireplumber, #bluetooth,
+#tray, #idle_inhibitor, #custom-power, #mpris, #language, #window, #disk { padding: 0 11px; color: @ws_fg; }
+#clock { color: @ws_accent; font-weight: bold; }
+#battery.charging { color: @ws_green; }
+#battery.warning:not(.charging) { color: @ws_yellow; }
+#battery.critical:not(.charging) { color: @ws_red; }
+#network.disconnected, #pulseaudio.muted, #wireplumber.muted { color: @ws_muted; }
+#custom-power { color: @ws_red; }
+
+window#waybar { background: transparent; color: #14183a; font-feature-settings: "lnum"; }
+.modules-left, .modules-center, .modules-right { background: #e9edfb; color: #14183a; border: 2px solid #14183a; border-radius: 6px 18px 7px 20px; box-shadow: 4px 4px 0 #ce5996; }
+#workspaces button:hover { background: #446900; color: #ffffff; }
+#workspaces button.active, #workspaces button.focused { background: #446900; color: #ffffff; font-weight: 700; border-radius: 4px 12px 5px 14px; box-shadow: 3px 3px 0 #ce5996; }
+#workspaces button.urgent { background: #b3005e; color: #ffffff; }
+tooltip { background: #ffffff; color: #14183a; border: 2px solid #14183a; border-radius: 3px 10px 4px 11px; box-shadow: none; font-weight: 700; }
+.modules-left, .modules-center, .modules-right { padding: 2px 10px; margin: 6px 10px 12px 10px; }
+#workspaces button.active label, #workspaces button.focused label { color: inherit; }
+tooltip label { color: inherit; }
+#clock { font-family: "Sedgwick Ave Display"; font-size: 16px; }

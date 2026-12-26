@@ -1,0 +1,16 @@
+// Wildstyle Chrome Wall for Zellij. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+themes {
+    wildstyle-chrome-wall {
+        fg "#14183a"
+        bg "#e1e7f8"
+        black "#f7f9ff"
+        red "#b3005e"
+        green "#446900"
+        yellow "#7e5a00"
+        blue "#2549c9"
+        magenta "#6b2ecf"
+        cyan "#08657b"
+        white "#464f80"
+        orange "#b23a00"
+    }
+}

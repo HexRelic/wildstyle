@@ -1,0 +1,110 @@
+{
+  "name": "Wildstyle",
+  "version": "1.0.0",
+  "license": "MIT",
+  "homepage": "https://github.com/HexRelic/wildstyle",
+  "description": "A graffiti paste-up palette: eight neon crew hues on a night wall (Night Yard) or on chrome paper (Chrome Wall). Every port reads its colours from this file.",
+  "crew_order": ["lime", "sun", "mint", "cyan", "coral", "blue", "magenta", "purple"],
+  "schemes": {
+    "night-yard": {
+      "name": "Night Yard",
+      "appearance": "dark",
+      "surfaces": {
+        "void": "#0B1026",
+        "night": "#0F1533",
+        "panel": "#141B3F",
+        "panel-alt": "#1A2350",
+        "elevated": "#212C5E",
+        "line": "#2E3B78",
+        "line-hot": "#4655A8"
+      },
+      "ink": {
+        "ink": "#05070F",
+        "shadow": "#05070F"
+      },
+      "text": {
+        "text": "#F2F5FF",
+        "text-dim": "#B9C3E8",
+        "text-faint": "#8892C4"
+      },
+      "crew": {
+        "lime":    { "fill": "#C6FF3D", "rule": "#C6FF3D", "deep": "#C6FF3D" },
+        "sun":     { "fill": "#FFD84D", "rule": "#FFD84D", "deep": "#FFD84D" },
+        "mint":    { "fill": "#3BF0A5", "rule": "#3BF0A5", "deep": "#3BF0A5" },
+        "cyan":    { "fill": "#22E6F2", "rule": "#22E6F2", "deep": "#22E6F2" },
+        "coral":   { "fill": "#FF7A45", "rule": "#FF7A45", "deep": "#FF7A45" },
+        "blue":    { "fill": "#5B8CFF", "rule": "#5B8CFF", "deep": "#5B8CFF" },
+        "magenta": { "fill": "#FF3D9E", "rule": "#FF3D9E", "deep": "#FF3D9E" },
+        "purple":  { "fill": "#A45CFF", "rule": "#A45CFF", "deep": "#A45CFF" }
+      },
+      "roles": {
+        "accent": "lime",
+        "accent-hot": "magenta",
+        "link-external": "cyan",
+        "selection": { "hue": "magenta", "alpha": 0.30 }
+      },
+      "terminal": {
+        "status": "draft",
+        "order": "black red green yellow blue magenta cyan white, then the bright eight",
+        "colors": [
+          "#1A2350", "#FF3D9E", "#C6FF3D", "#FFD84D", "#5B8CFF", "#A45CFF", "#22E6F2", "#B9C3E8",
+          "#4655A8", "#FF7A45", "#3BF0A5", "#FFE27A", "#8FB0FF", "#C08CFF", "#7DF3FA", "#F2F5FF"
+        ],
+        "background": "#0B1026",
+        "foreground": "#F2F5FF",
+        "cursor": "#FF3D9E",
+        "selection": "#2A3570"
+      }
+    },
+    "chrome-wall": {
+      "name": "Chrome Wall",
+      "appearance": "light",
+      "surfaces": {
+        "void": "#F7F9FF",
+        "night": "#E9EDFB",
+        "panel": "#EFF2FE",
+        "panel-alt": "#E1E7F8",
+        "elevated": "#FFFFFF",
+        "line": "#C6CFEC",
+        "line-hot": "#9EAAD8"
+      },
+      "ink": {
+        "ink": "#0B1026",
+        "shadow": "#161B42"
+      },
+      "text": {
+        "text": "#14183A",
+        "text-dim": "#464F80",
+        "text-faint": "#5A6394"
+      },
+      "crew": {
+        "lime":    { "fill": "#B6F224", "rule": "#7FB400", "deep": "#446900" },
+        "sun":     { "fill": "#FFC91F", "rule": "#D19A00", "deep": "#7E5A00" },
+        "mint":    { "fill": "#22DE96", "rule": "#10AE73", "deep": "#0A6E4A" },
+        "cyan":    { "fill": "#16D2E0", "rule": "#0FA3B8", "deep": "#08657B" },
+        "coral":   { "fill": "#FF6524", "rule": "#E64A00", "deep": "#B23A00" },
+        "blue":    { "fill": "#3F72FF", "rule": "#3160E8", "deep": "#2549C9" },
+        "magenta": { "fill": "#FF2E93", "rule": "#E00077", "deep": "#B3005E" },
+        "purple":  { "fill": "#8E42F5", "rule": "#7A34E0", "deep": "#6B2ECF" }
+      },
+      "roles": {
+        "accent": "lime",
+        "accent-hot": "magenta",
+        "link-external": "cyan",
+        "selection": { "hue": "cyan", "alpha": 0.35 }
+      },
+      "terminal": {
+        "status": "draft",
+        "order": "black red green yellow blue magenta cyan white, then the bright eight",
+        "colors": [
+          "#14183A", "#B3005E", "#446900", "#7E5A00", "#2549C9", "#6B2ECF", "#08657B", "#464F80",
+          "#5A6394", "#B23A00", "#0A6E4A", "#D19A00", "#3160E8", "#7A34E0", "#0FA3B8", "#0B1026"
+        ],
+        "background": "#F7F9FF",
+        "foreground": "#14183A",
+        "cursor": "#E00077",
+        "selection": "#D7F59A"
+      }
+    }
+  }
+}

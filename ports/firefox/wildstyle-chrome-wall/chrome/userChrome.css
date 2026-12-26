@@ -1,0 +1,57 @@
+/* Wildstyle Chrome Wall for Firefox and its forks. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+:root {
+  --ws-bg: #f7f9ff; --ws-bg-alt: #e9edfb; --ws-surface: #e1e7f8; --ws-border: #c6cfec;
+  --ws-fg: #14183a; --ws-muted: #464f80; --ws-accent: #446900; --ws-accent-fg: #ffffff;
+  --lwt-accent-color: var(--ws-bg-alt) !important;
+  --lwt-text-color: var(--ws-fg) !important;
+  --toolbox-bgcolor: var(--ws-bg-alt) !important;
+  --toolbox-textcolor: var(--ws-fg) !important;
+  --toolbar-bgcolor: var(--ws-bg-alt) !important;
+  --toolbar-color: var(--ws-fg) !important;
+  --tab-selected-bgcolor: var(--ws-surface) !important;
+  --tab-selected-textcolor: var(--ws-fg) !important;
+  --tab-border-radius: 12px !important;
+  --toolbar-field-background-color: var(--ws-surface) !important;
+  --toolbar-field-color: var(--ws-fg) !important;
+  --toolbar-field-focus-background-color: var(--ws-bg) !important;
+  --toolbar-field-focus-color: var(--ws-fg) !important;
+  --toolbar-field-focus-border-color: var(--ws-accent) !important;
+  --toolbar-field-border-radius: 12px !important;
+  --arrowpanel-background: var(--ws-bg-alt) !important;
+  --arrowpanel-color: var(--ws-fg) !important;
+  --arrowpanel-border-color: var(--ws-border) !important;
+  --arrowpanel-border-radius: 14px !important;
+  --panel-separator-color: var(--ws-border) !important;
+  --urlbarView-highlight-background: var(--ws-accent) !important;
+  --urlbarView-highlight-color: var(--ws-accent-fg) !important;
+  --focus-outline-color: var(--ws-accent) !important;
+  --button-primary-bgcolor: var(--ws-accent) !important;
+  --button-primary-color: var(--ws-accent-fg) !important;
+  --sidebar-background-color: var(--ws-bg-alt) !important;
+  --sidebar-text-color: var(--ws-fg) !important;
+  --sidebar-border-color: var(--ws-border) !important;
+  --chrome-content-separator-color: var(--ws-border) !important;
+  --newtab-background-color: var(--ws-bg) !important;
+}
+#navigator-toolbox, #TabsToolbar, #nav-bar, #PersonalToolbar, #titlebar {
+  background: var(--ws-bg-alt) !important; color: var(--ws-fg) !important; border-color: var(--ws-border) !important;
+}
+#navigator-toolbox { border-bottom: 1px solid var(--ws-border) !important; }
+.tab-background { border-radius: 12px !important; }
+.tab-background:is([selected], [multiselected]) { background: var(--ws-surface) !important; box-shadow: inset 0 -2px 0 var(--ws-accent) !important; }
+#urlbar-background, #searchbar { border-radius: 12px !important; }
+#urlbar[focused] > #urlbar-background { outline: 1px solid var(--ws-accent) !important; }
+menupopup, panel { --panel-background: var(--ws-bg-alt) !important; --panel-color: var(--ws-fg) !important; }
+#sidebar-box, #sidebar-header { background: var(--ws-bg-alt) !important; color: var(--ws-fg) !important; }
+
+/* ---- drawn look: wildstyle ---- */
+#navigator-toolbox { background: #e9edfb !important; color: #14183a !important; border: none !important; box-shadow: none !important; }
+.tab-background:is([selected], [multiselected]) { background: #b3005e !important; color: #ffffff !important; font-weight: 700 !important; border-radius: 4px 12px 5px 14px !important; }
+#urlbar-background, #searchbar { background: #e1e7f8 !important; color: #14183a !important; border: 2px solid #14183a !important; border-radius: 3px 10px 4px 12px !important; box-shadow: none !important; outline: none !important; }
+#nav-bar toolbarbutton:not([disabled]):hover > .toolbarbutton-icon, #nav-bar toolbarbutton:not([disabled]):hover > .toolbarbutton-badge-stack { background: #446900 !important; color: #ffffff !important; }
+#sidebar-box, #sidebar-header { background: #e9edfb !important; color: #14183a !important; border-right: 2px solid #14183a !important; }
+menupopup > menuitem:not([disabled])[_moz-menuactive], menupopup > menu:not([disabled])[_moz-menuactive], .subviewbutton:not([disabled]):hover { background: #446900 !important; color: #ffffff !important; font-weight: 700 !important; border-radius: 4px 12px 5px 14px !important; }
+tooltip { background: #ffffff !important; color: #14183a !important; border: 2px solid #14183a !important; border-radius: 3px 10px 4px 11px !important; box-shadow: none !important; font-weight: 700 !important; }
+#TabsToolbar, #nav-bar, #PersonalToolbar, #titlebar { background: transparent !important; border-color: transparent !important; }
+menupopup, panel { --panel-border-color: transparent !important; --panel-border-radius: 6px 18px 7px 20px !important; --panel-padding: 8px !important; }
+menupopup::part(content), panel::part(content) { border: 2px solid #14183a !important; border-radius: 6px 18px 7px 20px !important; }

@@ -1,0 +1,22 @@
+/**
+ * @name Wildstyle Night Yard
+ * @author HexRelic
+ * @description Wildstyle Night Yard: colours for Discord. MIT License
+ * @source https://github.com/HexRelic/wildstyle
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-light, .visual-refresh {
+  --background-primary: #0b1026; --background-secondary: #0f1533; --background-secondary-alt: #0f1533;
+  --background-tertiary: #080b1a; --background-floating: #0f1533;
+  --background-base-lowest: #080b1a; --background-base-lower: #0f1533; --background-base-low: #0f1533;
+  --background-surface-high: #141b3f; --background-surface-higher: #141b3f;
+  --background-surface-highest: #1a2350;
+  --background-modifier-hover: rgba(198, 255, 61, 0.08); --background-modifier-selected: rgba(198, 255, 61, 0.16);
+  --background-modifier-accent: #2e3b78; --channeltextarea-background: #141b3f;
+  --text-normal: #f2f5ff; --text-default: #f2f5ff; --text-muted: #8892c4; --header-primary: #f2f5ff;
+  --header-secondary: #8892c4; --text-link: #ff3d9e; --interactive-normal: #8892c4;
+  --interactive-hover: #f2f5ff; --interactive-active: #c6ff3d; --channels-default: #8892c4;
+  --brand-experiment: #c6ff3d; --brand-500: #c6ff3d; --brand-560: #baff14;
+  --button-filled-brand-background: #c6ff3d; --scrollbar-thin-thumb: #2e3b78;
+  --scrollbar-auto-thumb: #2e3b78; --border-subtle: #2e3b78;
+}

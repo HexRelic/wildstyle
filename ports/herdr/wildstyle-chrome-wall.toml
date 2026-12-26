@@ -1,0 +1,24 @@
+# Wildstyle Chrome Wall for herdr. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+[theme.custom]
+accent = "#446900"
+panel_bg = "reset"
+sidebar_bg = "#e9edfb"
+active_row_bg = "#d7f59a"
+selection_bg = "#d7f59a"
+surface0 = "#e1e7f8"
+surface1 = "#c8cee1"
+surface_dim = "#f7f9ff"
+overlay0 = "#464f80"
+overlay1 = "#343c68"
+text = "#14183a"
+subtext0 = "#282e56"
+mauve = "#6b2ecf"
+green = "#446900"
+yellow = "#7e5a00"
+red = "#b3005e"
+blue = "#2549c9"
+teal = "#08657b"
+peach = "#b23a00"
+
+[ui]
+accent = "#446900"

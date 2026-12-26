@@ -1,0 +1,85 @@
+" Wildstyle Night Yard for Vim. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+hi clear
+if exists("syntax_on") | syntax reset | endif
+set background=dark
+let g:colors_name = 'wildstyle_night_yard'
+
+hi Normal guifg=#f2f5ff guibg=#0b1026 gui=NONE cterm=NONE
+hi NormalFloat guifg=#f2f5ff guibg=#0f1533 gui=NONE cterm=NONE
+hi FloatBorder guifg=#2e3b78 guibg=#0f1533 gui=NONE cterm=NONE
+hi Comment guifg=#8892c4 guibg=NONE gui=italic cterm=italic
+hi Constant guifg=#ff7a45 guibg=NONE gui=NONE cterm=NONE
+hi String guifg=#c6ff3d guibg=NONE gui=NONE cterm=NONE
+hi Character guifg=#c6ff3d guibg=NONE gui=NONE cterm=NONE
+hi Number guifg=#ff7a45 guibg=NONE gui=NONE cterm=NONE
+hi Boolean guifg=#ff7a45 guibg=NONE gui=NONE cterm=NONE
+hi Float guifg=#ff7a45 guibg=NONE gui=NONE cterm=NONE
+hi Identifier guifg=#f2f5ff guibg=NONE gui=NONE cterm=NONE
+hi Function guifg=#5b8cff guibg=NONE gui=NONE cterm=NONE
+hi Statement guifg=#a45cff guibg=NONE gui=NONE cterm=NONE
+hi Conditional guifg=#a45cff guibg=NONE gui=NONE cterm=NONE
+hi Repeat guifg=#a45cff guibg=NONE gui=NONE cterm=NONE
+hi Label guifg=#ff3d9e guibg=NONE gui=NONE cterm=NONE
+hi Operator guifg=#22e6f2 guibg=NONE gui=NONE cterm=NONE
+hi Keyword guifg=#a45cff guibg=NONE gui=NONE cterm=NONE
+hi Exception guifg=#ff3d9e guibg=NONE gui=NONE cterm=NONE
+hi PreProc guifg=#ff3d9e guibg=NONE gui=NONE cterm=NONE
+hi Include guifg=#a45cff guibg=NONE gui=NONE cterm=NONE
+hi Define guifg=#a45cff guibg=NONE gui=NONE cterm=NONE
+hi Macro guifg=#ff3d9e guibg=NONE gui=NONE cterm=NONE
+hi Type guifg=#ffd84d guibg=NONE gui=NONE cterm=NONE
+hi StorageClass guifg=#ffd84d guibg=NONE gui=NONE cterm=NONE
+hi Structure guifg=#ffd84d guibg=NONE gui=NONE cterm=NONE
+hi Typedef guifg=#ffd84d guibg=NONE gui=NONE cterm=NONE
+hi Special guifg=#c6ff3d guibg=NONE gui=NONE cterm=NONE
+hi SpecialChar guifg=#c6ff3d guibg=NONE gui=NONE cterm=NONE
+hi Tag guifg=#c6ff3d guibg=NONE gui=NONE cterm=NONE
+hi Delimiter guifg=#8892c4 guibg=NONE gui=NONE cterm=NONE
+hi Underlined guifg=#ff3d9e guibg=NONE gui=underline cterm=underline
+hi Error guifg=#ff3d9e guibg=NONE gui=bold cterm=bold
+hi Todo guifg=#0b1026 guibg=#ffd84d gui=bold cterm=bold
+hi LineNr guifg=#50587d guibg=NONE gui=NONE cterm=NONE
+hi CursorLineNr guifg=#c6ff3d guibg=NONE gui=bold cterm=bold
+hi CursorLine guifg=NONE guibg=#141b3f gui=NONE cterm=NONE
+hi CursorColumn guifg=NONE guibg=#141b3f gui=NONE cterm=NONE
+hi ColorColumn guifg=NONE guibg=#0f1533 gui=NONE cterm=NONE
+hi SignColumn guifg=#8892c4 guibg=NONE gui=NONE cterm=NONE
+hi Folded guifg=#8892c4 guibg=#0f1533 gui=NONE cterm=NONE
+hi FoldColumn guifg=#8892c4 guibg=NONE gui=NONE cterm=NONE
+hi Visual guifg=NONE guibg=#2a3570 gui=NONE cterm=NONE
+hi Search guifg=#0b1026 guibg=#ffd84d gui=NONE cterm=NONE
+hi IncSearch guifg=#0b1026 guibg=#c6ff3d gui=NONE cterm=NONE
+hi CurSearch guifg=#0b1026 guibg=#c6ff3d gui=bold cterm=bold
+hi MatchParen guifg=#c6ff3d guibg=#141b3f gui=bold cterm=bold
+hi Pmenu guifg=#f2f5ff guibg=#0f1533 gui=NONE cterm=NONE
+hi PmenuSel guifg=#0b1026 guibg=#c6ff3d gui=bold cterm=bold
+hi PmenuSbar guifg=NONE guibg=#141b3f gui=NONE cterm=NONE
+hi PmenuThumb guifg=NONE guibg=#2e3b78 gui=NONE cterm=NONE
+hi StatusLine guifg=#f2f5ff guibg=#141b3f gui=NONE cterm=NONE
+hi StatusLineNC guifg=#8892c4 guibg=#0f1533 gui=NONE cterm=NONE
+hi TabLine guifg=#8892c4 guibg=#0f1533 gui=NONE cterm=NONE
+hi TabLineSel guifg=#0b1026 guibg=#c6ff3d gui=bold cterm=bold
+hi TabLineFill guifg=NONE guibg=#0f1533 gui=NONE cterm=NONE
+hi VertSplit guifg=#2e3b78 guibg=NONE gui=NONE cterm=NONE
+hi WinSeparator guifg=#2e3b78 guibg=NONE gui=NONE cterm=NONE
+hi NonText guifg=#50587d guibg=NONE gui=NONE cterm=NONE
+hi SpecialKey guifg=#50587d guibg=NONE gui=NONE cterm=NONE
+hi Whitespace guifg=#50587d guibg=NONE gui=NONE cterm=NONE
+hi EndOfBuffer guifg=#0b1026 guibg=NONE gui=NONE cterm=NONE
+hi Title guifg=#c6ff3d guibg=NONE gui=bold cterm=bold
+hi Directory guifg=#c6ff3d guibg=NONE gui=NONE cterm=NONE
+hi Question guifg=#ff3d9e guibg=NONE gui=NONE cterm=NONE
+hi MoreMsg guifg=#ff3d9e guibg=NONE gui=NONE cterm=NONE
+hi ModeMsg guifg=#f2f5ff guibg=NONE gui=bold cterm=bold
+hi WarningMsg guifg=#ffd84d guibg=NONE gui=NONE cterm=NONE
+hi ErrorMsg guifg=#ff3d9e guibg=NONE gui=bold cterm=bold
+hi WildMenu guifg=#0b1026 guibg=#c6ff3d gui=NONE cterm=NONE
+hi Cursor guifg=#0b1026 guibg=#ff3d9e gui=NONE cterm=NONE
+hi DiffAdd guifg=#c6ff3d guibg=NONE gui=NONE cterm=NONE
+hi DiffChange guifg=#ffd84d guibg=NONE gui=NONE cterm=NONE
+hi DiffDelete guifg=#ff3d9e guibg=NONE gui=NONE cterm=NONE
+hi DiffText guifg=#0b1026 guibg=#ffd84d gui=NONE cterm=NONE
+hi SpellBad guifg=#ff3d9e guibg=NONE gui=undercurl cterm=undercurl
+hi SpellCap guifg=#ffd84d guibg=NONE gui=undercurl cterm=undercurl
+hi QuickFixLine guifg=NONE guibg=#141b3f gui=bold cterm=bold
+let g:terminal_ansi_colors = ['#1a2350', '#ff3d9e', '#c6ff3d', '#ffd84d', '#5b8cff', '#a45cff', '#22e6f2', '#b9c3e8', '#4655a8', '#ff7a45', '#3bf0a5', '#ffe27a', '#8fb0ff', '#c08cff', '#7df3fa', '#f2f5ff']

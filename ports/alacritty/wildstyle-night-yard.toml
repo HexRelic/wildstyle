@@ -1,0 +1,65 @@
+# Wildstyle Night Yard for Alacritty. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+[colors.primary]
+background = "#0b1026"
+foreground = "#f2f5ff"
+
+[colors.cursor]
+text = "#0b1026"
+cursor = "#ff3d9e"
+
+[colors.selection]
+text = "#f2f5ff"
+background = "#2a3570"
+
+[colors.normal]
+black = "#1a2350"
+red = "#ff3d9e"
+green = "#c6ff3d"
+yellow = "#ffd84d"
+blue = "#5b8cff"
+magenta = "#a45cff"
+cyan = "#22e6f2"
+white = "#b9c3e8"
+
+[colors.bright]
+black = "#4655a8"
+red = "#ff7a45"
+green = "#3bf0a5"
+yellow = "#ffe27a"
+blue = "#8fb0ff"
+magenta = "#c08cff"
+cyan = "#7df3fa"
+white = "#f2f5ff"
+
+[colors.dim]
+black = "#151c41"
+red = "#aa2d74"
+green = "#85ab35"
+yellow = "#aa923f"
+blue = "#3f61b3"
+magenta = "#6e41b3"
+cyan = "#1a9bab"
+white = "#7c84a4"
+
+[colors.vi_mode_cursor]
+text = "#0b1026"
+cursor = "#c6ff3d"
+
+[colors.search]
+matches = { foreground = "#ffffff", background = "#605634" }
+focused_match = { foreground = "#000000", background = "#ffd84d" }
+
+[colors.hints]
+start = { foreground = "#0b1026", background = "#c6ff3d" }
+end = { foreground = "#f2f5ff", background = "#141b3f" }
+
+[colors.footer_bar]
+foreground = "#f2f5ff"
+background = "#141b3f"
+
+[colors.line_indicator]
+foreground = "#0b1026"
+background = "#c6ff3d"
+
+[bell]
+color = "#c6ff3d"

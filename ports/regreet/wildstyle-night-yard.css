@@ -1,0 +1,11 @@
+/* Wildstyle Night Yard for ReGreet. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+window { background-color: #0b1026; color: #f2f5ff; }
+frame.background { background-color: rgba(11, 16, 38, 0.90); color: #f2f5ff; border: 1px solid #2e3b78; border-radius: 20px; }
+entry, passwordentry, combobox button, button { background-image: none; background-color: #141b3f; color: #f2f5ff;
+  border: 1px solid #2e3b78; border-radius: 12px; box-shadow: none; text-shadow: none; }
+entry:focus-within, passwordentry:focus-within { border-color: #c6ff3d; outline: 2px solid rgba(198, 255, 61, 0.60); outline-offset: -1px; }
+button:hover { background-color: #1a2350; }
+button.suggested-action { background-color: #c6ff3d; color: #0b1026; border-color: #c6ff3d; }
+button.destructive-action { background-color: #ff3d9e; color: #000000; border-color: #ff3d9e; }
+popover contents, popover arrow { background-color: #0f1533; color: #f2f5ff; border-color: #2e3b78; }
+infobar, infobar > revealer > box { background-color: #0f1533; color: #f2f5ff; }

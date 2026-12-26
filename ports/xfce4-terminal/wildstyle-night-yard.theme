@@ -1,0 +1,13 @@
+[Scheme]
+Name=Wildstyle Night Yard
+ColorForeground=#f2f5ff
+ColorBackground=#0b1026
+ColorCursor=#ff3d9e
+ColorCursorUseDefault=FALSE
+ColorBold=#f2f5ff
+ColorBoldUseDefault=FALSE
+ColorSelection=#2a3570
+ColorSelectionBackground=#2a3570
+ColorSelectionUseDefault=FALSE
+TabActivityColor=#c6ff3d
+ColorPalette=#1a2350;#ff3d9e;#c6ff3d;#ffd84d;#5b8cff;#a45cff;#22e6f2;#b9c3e8;#4655a8;#ff7a45;#3bf0a5;#ffe27a;#8fb0ff;#c08cff;#7df3fa;#f2f5ff

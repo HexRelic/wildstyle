@@ -1,0 +1,9 @@
+/* Wildstyle Night Yard for the Xfce panel and Whisker Menu. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+.xfce4-panel button { border-radius: 12px; border: none; box-shadow: none; }
+.xfce4-panel button:hover { background-color: rgba(198, 255, 61, 0.14); }
+.xfce4-panel button:checked, .xfce4-panel button:active { background-color: rgba(198, 255, 61, 0.24); box-shadow: inset 0 -2px #c6ff3d; }
+.xfce4-panel .tasklist button:checked { color: #f2f5ff; }
+#whiskermenu-window { background-color: #0f1533; border: 1px solid #2e3b78; border-radius: 14px; }
+#whiskermenu-window entry { background-color: #141b3f; color: #f2f5ff; border-radius: 12px; border: 1px solid #2e3b78; }
+#whiskermenu-window treeview:selected, #whiskermenu-window button:checked { background-color: #c6ff3d; color: #0b1026; border-radius: 12px; }
+#whiskermenu-window button:hover { background-color: rgba(198, 255, 61, 0.14); border-radius: 12px; }

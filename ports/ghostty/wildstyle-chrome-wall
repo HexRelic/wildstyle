@@ -1,0 +1,24 @@
+# Wildstyle Chrome Wall for Ghostty. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+palette = 0=#14183a
+palette = 1=#b3005e
+palette = 2=#446900
+palette = 3=#7e5a00
+palette = 4=#2549c9
+palette = 5=#6b2ecf
+palette = 6=#08657b
+palette = 7=#464f80
+palette = 8=#5a6394
+palette = 9=#b23a00
+palette = 10=#0a6e4a
+palette = 11=#d19a00
+palette = 12=#3160e8
+palette = 13=#7a34e0
+palette = 14=#0fa3b8
+palette = 15=#0b1026
+background = #f7f9ff
+foreground = #14183a
+cursor-color = #e00077
+cursor-text = #f7f9ff
+selection-background = #d7f59a
+selection-foreground = #14183a
+unfocused-split-fill = #e9edfb

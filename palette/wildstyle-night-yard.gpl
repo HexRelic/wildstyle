@@ -1,0 +1,25 @@
+GIMP Palette
+Name: Wildstyle Night Yard
+Columns: 8
+# Wildstyle 1.0.0 palette. Generated from palette/palette.json by tools/palette.py: edit the JSON, not this file.
+# MIT License, https://github.com/HexRelic/wildstyle
+198 255  61	lime
+255 216  77	sun
+ 59 240 165	mint
+ 34 230 242	cyan
+255 122  69	coral
+ 91 140 255	blue
+255  61 158	magenta
+164  92 255	purple
+ 11  16  38	void
+ 15  21  51	night
+ 20  27  63	panel
+ 26  35  80	panel-alt
+ 33  44  94	elevated
+ 46  59 120	line
+ 70  85 168	line-hot
+  5   7  15	ink
+  5   7  15	shadow
+242 245 255	text
+185 195 232	text-dim
+136 146 196	text-faint

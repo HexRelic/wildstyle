@@ -1,0 +1,41 @@
+GIMP Palette
+Name: Wildstyle Chrome Wall
+Columns: 8
+# Wildstyle 1.0.0 palette. Generated from palette/palette.json by tools/palette.py: edit the JSON, not this file.
+# MIT License, https://github.com/HexRelic/wildstyle
+182 242  36	lime
+255 201  31	sun
+ 34 222 150	mint
+ 22 210 224	cyan
+255 101  36	coral
+ 63 114 255	blue
+255  46 147	magenta
+142  66 245	purple
+127 180   0	lime-rule
+209 154   0	sun-rule
+ 16 174 115	mint-rule
+ 15 163 184	cyan-rule
+230  74   0	coral-rule
+ 49  96 232	blue-rule
+224   0 119	magenta-rule
+122  52 224	purple-rule
+ 68 105   0	lime-deep
+126  90   0	sun-deep
+ 10 110  74	mint-deep
+  8 101 123	cyan-deep
+178  58   0	coral-deep
+ 37  73 201	blue-deep
+179   0  94	magenta-deep
+107  46 207	purple-deep
+247 249 255	void
+233 237 251	night
+239 242 254	panel
+225 231 248	panel-alt
+255 255 255	elevated
+198 207 236	line
+158 170 216	line-hot
+ 11  16  38	ink
+ 22  27  66	shadow
+ 20  24  58	text
+ 70  79 128	text-dim
+ 90  99 148	text-faint

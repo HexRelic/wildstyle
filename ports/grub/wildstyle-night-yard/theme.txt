@@ -1,0 +1,40 @@
+# Wildstyle Night Yard for GRUB. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+title-text: ""
+desktop-image: "background.png"
+desktop-color: "#0b1026"
+terminal-box: "terminal_box_*.png"
+
++ boot_menu {
+  left = 27%
+  top = 32%
+  width = 46%
+  height = 44%
+  item_color = "#8892c4"
+  selected_item_color = "#0b1026"
+  item_height = 38
+  item_spacing = 8
+  item_padding = 14
+  selected_item_pixmap_style = "select_*.png"
+  scrollbar = false
+}
+
++ label {
+  left = 27%
+  top = 22%
+  width = 46%
+  align = "center"
+  text = "Wildstyle"
+  color = "#c6ff3d"
+}
+
++ progress_bar {
+  id = "__timeout__"
+  left = 27%
+  top = 80%
+  width = 46%
+  height = 4
+  fg_color = "#c6ff3d"
+  bg_color = "#141b3f"
+  border_color = "#141b3f"
+  show_text = false
+}

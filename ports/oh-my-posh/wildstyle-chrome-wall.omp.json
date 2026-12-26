@@ -1,0 +1,78 @@
+{
+  "version": 3,
+  "final_space": true,
+  "palette": {
+    "bg": "#f7f9ff",
+    "surface": "#e1e7f8",
+    "fg": "#14183a",
+    "muted": "#464f80",
+    "accent": "#446900",
+    "accent2": "#b3005e",
+    "accent_fg": "#ffffff",
+    "red": "#b3005e",
+    "green": "#446900",
+    "yellow": "#7e5a00",
+    "blue": "#2549c9",
+    "magenta": "#6b2ecf",
+    "cyan": "#08657b"
+  },
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#ffffff",
+          "template": "<b> ✶ {{ .PWD }} </b>",
+          "background": "#446900"
+        },
+        {
+          "type": "git",
+          "style": "plain",
+          "foreground": "#ffffff",
+          "template": "<b> {{ .HEAD }} </b>",
+          "background": "#b3005e"
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "right",
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#0b1026",
+          "template": "{{ if ne .Code 0 }} buffed, {{ .Code }} {{ end }}",
+          "background": "#ffffff"
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#b3005e",
+          "template": "{{ if eq .Code 0 }}➤{{ end }}"
+        },
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#b3005e",
+          "template": "{{ if ne .Code 0 }}✗{{ end }}"
+        },
+        {
+          "type": "text",
+          "style": "plain",
+          "template": " "
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "manifest_version": 3,
+  "name": "Wildstyle Chrome Wall",
+  "version": "1.0.0",
+  "description": "Wildstyle Chrome Wall for Chromium browsers, by HexRelic. MIT License.",
+  "theme": {
+    "colors": {
+      "frame": [
+        233,
+        237,
+        251
+      ],
+      "frame_inactive": [
+        233,
+        237,
+        251
+      ],
+      "frame_incognito": [
+        255,
+        255,
+        255
+      ],
+      "toolbar": [
+        225,
+        231,
+        248
+      ],
+      "toolbar_text": [
+        20,
+        24,
+        58
+      ],
+      "toolbar_button_icon": [
+        20,
+        24,
+        58
+      ],
+      "tab_text": [
+        20,
+        24,
+        58
+      ],
+      "tab_background_text": [
+        70,
+        79,
+        128
+      ],
+      "tab_background_text_inactive": [
+        70,
+        79,
+        128
+      ],
+      "bookmark_text": [
+        20,
+        24,
+        58
+      ],
+      "background_tab": [
+        233,
+        237,
+        251
+      ],
+      "background_tab_inactive": [
+        233,
+        237,
+        251
+      ],
+      "ntp_background": [
+        247,
+        249,
+        255
+      ],
+      "ntp_text": [
+        20,
+        24,
+        58
+      ],
+      "ntp_link": [
+        68,
+        105,
+        0
+      ],
+      "omnibox_background": [
+        247,
+        249,
+        255
+      ],
+      "omnibox_text": [
+        20,
+        24,
+        58
+      ],
+      "button_background": [
+        225,
+        231,
+        248
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "bottom"
+    }
+  }
+}

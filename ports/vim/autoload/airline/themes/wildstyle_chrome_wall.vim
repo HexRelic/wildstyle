@@ -1,0 +1,19 @@
+" Wildstyle Chrome Wall for Vim (airline). Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+let g:airline#themes#wildstyle_chrome_wall#palette = {}
+let s:normal_a = ['#f7f9ff', '#446900', 11, 2]
+let g:airline#themes#wildstyle_chrome_wall#palette.normal = airline#themes#generate_color_map(s:normal_a, ['#14183a', '#e1e7f8', 0, 14], ['#464f80', '#e9edfb', 7, 14])
+let g:airline#themes#wildstyle_chrome_wall#palette.normal_modified = { 'airline_c': ['#7e5a00', '#e9edfb', 3, 14, ''] }
+let s:insert_a = ['#f7f9ff', '#446900', 11, 2]
+let g:airline#themes#wildstyle_chrome_wall#palette.insert = airline#themes#generate_color_map(s:insert_a, ['#14183a', '#e1e7f8', 0, 14], ['#464f80', '#e9edfb', 7, 14])
+let g:airline#themes#wildstyle_chrome_wall#palette.insert_modified = { 'airline_c': ['#7e5a00', '#e9edfb', 3, 14, ''] }
+let s:visual_a = ['#f7f9ff', '#6b2ecf', 11, 5]
+let g:airline#themes#wildstyle_chrome_wall#palette.visual = airline#themes#generate_color_map(s:visual_a, ['#14183a', '#e1e7f8', 0, 14], ['#464f80', '#e9edfb', 7, 14])
+let g:airline#themes#wildstyle_chrome_wall#palette.visual_modified = { 'airline_c': ['#7e5a00', '#e9edfb', 3, 14, ''] }
+let s:replace_a = ['#f7f9ff', '#b3005e', 11, 1]
+let g:airline#themes#wildstyle_chrome_wall#palette.replace = airline#themes#generate_color_map(s:replace_a, ['#14183a', '#e1e7f8', 0, 14], ['#464f80', '#e9edfb', 7, 14])
+let g:airline#themes#wildstyle_chrome_wall#palette.replace_modified = { 'airline_c': ['#7e5a00', '#e9edfb', 3, 14, ''] }
+let s:terminal_a = ['#f7f9ff', '#08657b', 11, 6]
+let g:airline#themes#wildstyle_chrome_wall#palette.terminal = airline#themes#generate_color_map(s:terminal_a, ['#14183a', '#e1e7f8', 0, 14], ['#464f80', '#e9edfb', 7, 14])
+let g:airline#themes#wildstyle_chrome_wall#palette.terminal_modified = { 'airline_c': ['#7e5a00', '#e9edfb', 3, 14, ''] }
+let g:airline#themes#wildstyle_chrome_wall#palette.inactive = airline#themes#generate_color_map(['#464f80', '#e9edfb', 7, 14], ['#464f80', '#e9edfb', 7, 14], ['#464f80', '#e9edfb', 7, 14])
+let g:airline#themes#wildstyle_chrome_wall#palette.accents = { 'red': ['#b3005e', '', 1, ''] }

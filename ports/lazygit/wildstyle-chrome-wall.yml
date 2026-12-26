@@ -1,0 +1,16 @@
+# Wildstyle Chrome Wall for lazygit. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+gui:
+  border: rounded
+  theme:
+    activeBorderColor: ["#446900", "bold"]
+    inactiveBorderColor: ["#c6cfec"]
+    searchingActiveBorderColor: ["#7e5a00", "bold"]
+    optionsTextColor: ["#2549c9"]
+    selectedLineBgColor: ["#e1e7f8"]
+    inactiveViewSelectedLineBgColor: ["#e9edfb"]
+    cherryPickedCommitFgColor: ["#446900"]
+    cherryPickedCommitBgColor: ["#e1e7f8"]
+    markedBaseCommitFgColor: ["#b3005e"]
+    markedBaseCommitBgColor: ["#e1e7f8"]
+    unstagedChangesColor: ["#b3005e"]
+    defaultFgColor: ["#14183a"]

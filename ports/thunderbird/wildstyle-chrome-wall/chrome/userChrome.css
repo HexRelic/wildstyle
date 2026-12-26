@@ -1,0 +1,98 @@
+/* Wildstyle Chrome Wall for Thunderbird. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+:root {
+  color-scheme: light !important;
+  --color-surface-base: #f7f9ff !important;
+  --color-surface-raised: #e1e7f8 !important;
+  --color-surface-subtle: #eef0f7 !important;
+  --color-surface-lower: #e9edfb !important;
+  --color-surface-deep: #ffffff !important;
+  --color-surface-border: #c6cfec !important;
+  --color-surface-border-intense: #9198b7 !important;
+  --color-primary-soft: #d7f59a !important;
+  --color-primary-default: #446900 !important;
+  --color-primary-hover: #3d5d09 !important;
+  --color-primary-pressed: #688633 !important;
+  --color-secondary-soft: #e1e7f8 !important;
+  --color-secondary-default: #b3005e !important;
+  --color-secondary-hover: #9b0459 !important;
+  --color-success-default: #446900 !important;
+  --color-warning-default: #7e5a00 !important;
+  --color-critical-default: #b3005e !important;
+  --color-success-soft: #d0d9c7 !important;
+  --color-warning-soft: #dcd6c7 !important;
+  --color-critical-soft: #e8c2dc !important;
+  --color-text-base: #14183a !important;
+  --color-text-base-inverted: #f7f9ff !important;
+  --color-text-secondary: #2d345d !important;
+  --color-text-muted: #464f80 !important;
+  --color-text-brand: #446900 !important;
+  --color-text-highlight: #446900 !important;
+  --color-text-success: #446900 !important;
+  --color-text-warning: #7e5a00 !important;
+  --color-text-critical: #b3005e !important;
+  --selected-item-color: #446900 !important;
+  --selected-item-text-color: #ffffff !important;
+  --color-accent-primary: #446900 !important;
+  --color-accent-primary-hover: #3d5d09 !important;
+  --layout-background-0: #f7f9ff !important;
+  --layout-background-1: #eef0f7 !important;
+  --layout-background-2: #e5e7ef !important;
+  --layout-background-3: #e1e7f8 !important;
+  --layout-background-4: #c8cee1 !important;
+  --layout-color-0: #14183a !important;
+  --layout-color-1: #14183a !important;
+  --layout-color-2: #464f80 !important;
+  --layout-color-3: #464f80 !important;
+  --layout-border-0: #c6cfec !important;
+  --layout-border-1: #c6cfec !important;
+  --layout-border-2: #a2aac8 !important;
+  --toolbox-background-color: #e9edfb !important;
+  --toolbox-background-color-inactive: #e9edfb !important;
+  --toolbox-text-color: #14183a !important;
+  --toolbox-text-color-inactive: #464f80 !important;
+  --tabs-toolbar-background-color: #e9edfb !important;
+  --lwt-accent-color: #e9edfb !important;
+  --lwt-text-color: #14183a !important;
+  --toolbar-bgcolor: #f7f9ff !important;
+  --toolbar-color: #14183a !important;
+  --spaces-bg-color: #e9edfb !important;
+  --spaces-button-text-color: #14183a !important;
+  --spaces-button-active-bg-color: #446900 !important;
+  --spaces-button-active-text-color: #ffffff !important;
+  --spaces-button-badge-bg-color: #b3005e !important;
+  --spaces-button-badge-text-color: #ffffff !important;
+  --sidebar-background-color: #e9edfb !important;
+  --sidebar-text-color: #14183a !important;
+  --toolbar-field-background-color: #e1e7f8 !important;
+  --toolbar-field-color: #14183a !important;
+  --toolbar-field-focus-border-color: #446900 !important;
+  --focus-outline-color: #446900 !important;
+  --panel-background-color: #e9edfb !important;
+  --panel-text-color: #14183a !important;
+  --panel-border-color: #c6cfec !important;
+  --arrowpanel-background: #e9edfb !important;
+  --arrowpanel-color: #14183a !important;
+  --arrowpanel-border-color: #c6cfec !important;
+  --button-background-color-primary: #446900 !important;
+  --button-text-color-primary: #ffffff !important;
+  --button-primary-background-color: #446900 !important;
+  --button-primary-text-color: #ffffff !important;
+  --button-border-radius: 12px !important;
+  --listbox-border-radius: 6px !important;
+}
+#navigation-toolbox, #titlebar, unified-toolbar { background: #e9edfb !important; color: #14183a !important; }
+#folderPane, #folderPaneHeaderBar { background: #e9edfb !important; color: #14183a !important; }
+menupopup, panel { --panel-background: #e9edfb !important; --panel-color: #14183a !important; --panel-border-radius: 14px !important; }
+
+/* ---- drawn look: wildstyle ---- */
+#navigation-toolbox, #titlebar { background: #e9edfb !important; color: #14183a !important; border: none !important; box-shadow: none !important; }
+.tabmail-tab[selected] > .tab-stack > .tab-background { background: #b3005e !important; color: #ffffff !important; font-weight: 700 !important; border-radius: 4px 12px 5px 14px !important; }
+#spacesToolbar { background: #e9edfb !important; color: #14183a !important; border-right: 2px solid #14183a !important; }
+#folderTree li.selected > .container { background: #446900 !important; color: #ffffff !important; font-weight: 700 !important; border-radius: 4px 12px 5px 14px !important; box-shadow: 3px 3px 0 #ce5996 !important; }
+#folderTree li:not(.selected) > .container:hover { background: rgba(68, 105, 0, 0.18) !important; border-radius: 4px 12px 5px 14px !important; }
+#folderPaneWriteMessage { background: #446900 !important; color: #ffffff !important; font-weight: 700 !important; }
+menupopup > menuitem:not([disabled])[_moz-menuactive], menupopup > menu:not([disabled])[_moz-menuactive], .subviewbutton:not([disabled]):hover { background: #446900 !important; color: #ffffff !important; font-weight: 700 !important; border-radius: 4px 12px 5px 14px !important; }
+tooltip { background: #ffffff !important; color: #14183a !important; border: 2px solid #14183a !important; border-radius: 3px 10px 4px 11px !important; box-shadow: none !important; font-weight: 700 !important; }
+#folderTree li.selected > .container * { color: inherit !important; }
+menupopup, panel { --panel-border-color: transparent !important; --panel-border-radius: 6px 18px 7px 20px !important; --panel-padding: 8px !important; }
+menupopup::part(content), panel::part(content) { border: 2px solid #14183a !important; border-radius: 6px 18px 7px 20px !important; }

@@ -1,0 +1,13 @@
+[Scheme]
+Name=Wildstyle Chrome Wall
+ColorForeground=#14183a
+ColorBackground=#f7f9ff
+ColorCursor=#e00077
+ColorCursorUseDefault=FALSE
+ColorBold=#14183a
+ColorBoldUseDefault=FALSE
+ColorSelection=#d7f59a
+ColorSelectionBackground=#d7f59a
+ColorSelectionUseDefault=FALSE
+TabActivityColor=#446900
+ColorPalette=#14183a;#b3005e;#446900;#7e5a00;#2549c9;#6b2ecf;#08657b;#464f80;#5a6394;#b23a00;#0a6e4a;#d19a00;#3160e8;#7a34e0;#0fa3b8;#0b1026

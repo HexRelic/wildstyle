@@ -1,0 +1,30 @@
+{
+  "id": "wildstyle",
+  "display_name": "Wildstyle",
+  "inherits": "default",
+  "border": {
+    "top_left": "▛",
+    "top": "▀",
+    "top_right": "▜",
+    "right": "▐",
+    "bottom_right": "▟",
+    "bottom": "▄",
+    "bottom_left": "▙",
+    "left": "▌"
+  },
+  "close": "✖",
+  "maximize": "■",
+  "minimize": "▬",
+  "state_needs_input": "!",
+  "state_working": "✶",
+  "state_done": "✔",
+  "state_idle": "▪",
+  "state_errored": "✖",
+  "scrollbar_thumb": "█",
+  "scrollbar_track": "▒",
+  "marker": "➤",
+  "bullet": "▪",
+  "pill_left": "",
+  "pill_right": "",
+  "folder": "󰙥"
+}

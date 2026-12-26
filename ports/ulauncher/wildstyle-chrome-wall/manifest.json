@@ -1,0 +1,12 @@
+{
+  "manifest_version": "1",
+  "name": "wildstyle-chrome-wall",
+  "display_name": "Wildstyle Chrome Wall",
+  "extend_theme": null,
+  "css_file": "theme.css",
+  "css_file_gtk_3.20+": "theme.css",
+  "matched_text_hl_colors": {
+    "when_selected": "#ffffff",
+    "when_not_selected": "#446900"
+  }
+}

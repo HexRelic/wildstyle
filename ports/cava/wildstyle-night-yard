@@ -1,0 +1,10 @@
+; Wildstyle Night Yard for cava. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+[color]
+background = 'default'
+foreground = '#c6ff3d'
+gradient = 1
+gradient_count = 4
+gradient_color_1 = '#ff3d9e'
+gradient_color_2 = '#ec7d7e'
+gradient_color_3 = '#d9bd5e'
+gradient_color_4 = '#c6ff3d'

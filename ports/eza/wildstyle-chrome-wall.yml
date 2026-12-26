@@ -1,0 +1,20 @@
+# Wildstyle Chrome Wall for eza. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+filekinds: {"normal": {"foreground": "#14183a"}, "directory": {"foreground": "#446900", "is_bold": true}, "symlink": {"foreground": "#b3005e"}, "pipe": {"foreground": "#7e5a00"}, "block_device": {"foreground": "#b23a00"}, "char_device": {"foreground": "#b23a00"}, "socket": {"foreground": "#7e5a00"}, "special": {"foreground": "#7e5a00"}, "executable": {"foreground": "#446900", "is_bold": true}, "mount_point": {"foreground": "#446900", "is_bold": true, "is_underline": true}}
+perms: {"user_read": {"foreground": "#7e5a00"}, "user_write": {"foreground": "#b3005e"}, "group_read": {"foreground": "#7e5a00"}, "group_write": {"foreground": "#b3005e"}, "other_read": {"foreground": "#7e5a00"}, "other_write": {"foreground": "#b3005e"}, "user_execute_file": {"foreground": "#446900", "is_bold": true}, "user_execute_other": {"foreground": "#446900"}, "group_execute": {"foreground": "#446900"}, "other_execute": {"foreground": "#446900"}, "special_user_file": {"foreground": "#6b2ecf"}, "special_other": {"foreground": "#6b2ecf"}, "attribute": {"foreground": "#464f80"}}
+size: {"major": {"foreground": "#14183a"}, "minor": {"foreground": "#464f80"}, "number_byte": {"foreground": "#464f80"}, "number_kilo": {"foreground": "#446900"}, "number_mega": {"foreground": "#7e5a00"}, "number_giga": {"foreground": "#b23a00"}, "number_huge": {"foreground": "#b3005e"}, "unit_byte": {"foreground": "#464f80"}, "unit_kilo": {"foreground": "#446900"}, "unit_mega": {"foreground": "#7e5a00"}, "unit_giga": {"foreground": "#b23a00"}, "unit_huge": {"foreground": "#b3005e"}}
+users: {"user_you": {"foreground": "#14183a", "is_bold": true}, "user_root": {"foreground": "#b3005e"}, "user_other": {"foreground": "#6b2ecf"}, "group_yours": {"foreground": "#14183a"}, "group_other": {"foreground": "#464f80"}, "group_root": {"foreground": "#b3005e"}}
+links: {"normal": {"foreground": "#b3005e"}, "multi_link_file": {"foreground": "#f7f9ff", "background": "#b3005e"}}
+git: {"new": {"foreground": "#446900"}, "modified": {"foreground": "#7e5a00"}, "deleted": {"foreground": "#b3005e"}, "renamed": {"foreground": "#b3005e"}, "typechange": {"foreground": "#6b2ecf"}, "ignored": {"foreground": "#464f80"}, "conflicted": {"foreground": "#b3005e", "is_bold": true}}
+git_repo: {"branch_main": {"foreground": "#446900"}, "branch_other": {"foreground": "#7e5a00"}, "git_clean": {"foreground": "#446900"}, "git_dirty": {"foreground": "#b3005e"}}
+file_type: {"image": {"foreground": "#7e5a00"}, "video": {"foreground": "#6b2ecf"}, "music": {"foreground": "#6b2ecf"}, "crypto": {"foreground": "#b3005e", "is_bold": true}, "document": {"foreground": "#08657b"}, "compressed": {"foreground": "#b3005e"}, "temp": {"foreground": "#464f80"}, "compiled": {"foreground": "#464f80"}, "build": {"foreground": "#b23a00", "is_bold": true}, "source": {"foreground": "#2549c9"}}
+punctuation: {"foreground": "#464f80"}
+inode: {"foreground": "#464f80"}
+blocks: {"foreground": "#464f80"}
+octal: {"foreground": "#464f80"}
+flags: {"foreground": "#464f80"}
+date: {"foreground": "#2549c9"}
+header: {"foreground": "#446900", "is_underline": true}
+symlink_path: {"foreground": "#b3005e"}
+control_char: {"foreground": "#b3005e"}
+broken_symlink: {"foreground": "#b3005e"}
+broken_path_overlay: {"foreground": "#b3005e", "is_underline": true}

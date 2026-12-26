@@ -1,0 +1,37 @@
+/* Wildstyle Chrome Wall for Rofi. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+configuration {
+    show-icons: true;
+    drun-display-format: "{name}";
+    display-drun: "  Apps";
+    display-run: "  Run";
+    display-window: "  Windows";
+}
+* {
+    bg: #f7f9ffff;
+    bg-alt: #e9edfbff;
+    surface: #e1e7f8;
+    fg: #14183a;
+    muted: #464f80;
+    accent: #446900;
+    accent2: #b3005e;
+    accent-fg: #ffffff;
+    ink: #0b1026;
+    border-col: #c6cfec;
+    urgent: #b3005e;
+    font: "Poppins 12";
+    background-color: transparent;
+    text-color: @fg;
+}
+element-text, element-icon { background-color: transparent; text-color: inherit; vertical-align: 0.5; }
+
+window { width: 620px; location: center; anchor: center; border: 2px; border-color: #14183a; border-radius: 6px 18px 7px 20px; background-color: #e1e7f8; }
+mainbox { padding: 20px 22px; spacing: 14px; children: [ textbox-title, inputbar, listview ]; }
+textbox-title { expand: false; str: "Wildstyle"; font: "Sedgwick Ave Display 26"; text-color: #b3005e; }
+inputbar { padding: 10px 16px; spacing: 12px; children: [ prompt, entry ]; border: 2px; border-color: #14183a; border-radius: 3px 10px 4px 12px; background-color: #e9edfb; }
+prompt { text-color: #446900; }
+entry { placeholder: "what goes up tonight?"; placeholder-color: #464f80; text-color: #14183a; }
+listview { lines: 8; spacing: 5px; scrollbar: false; fixed-height: false; dynamic: true; }
+element { padding: 8px 14px; spacing: 12px; border-radius: 4px 12px 5px 14px; }
+element normal.normal, element alternate.normal { text-color: #14183a; }
+element selected.normal { background-color: #446900; text-color: #ffffff; border: 0 4px 4px 0; border-color: #b3005e; }
+element-icon { size: 28px; }

@@ -1,0 +1,10 @@
+; Wildstyle Chrome Wall for cava. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+[color]
+background = 'default'
+foreground = '#446900'
+gradient = 1
+gradient_count = 4
+gradient_color_1 = '#b3005e'
+gradient_color_2 = '#8e233f'
+gradient_color_3 = '#6a4520'
+gradient_color_4 = '#446900'

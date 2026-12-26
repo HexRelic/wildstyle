@@ -1,0 +1,42 @@
+# Wildstyle Night Yard for GTK. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+gtk-color-scheme = "fg_color:#f2f5ff\nbg_color:#0b1026\nbase_color:#080b1a\ntext_color:#f2f5ff\nselected_bg_color:#c6ff3d\nselected_fg_color:#0b1026\ntooltip_bg_color:#141b3f\ntooltip_fg_color:#f2f5ff"
+gtk-auto-mnemonics = 1
+gtk-primary-button-warps-slider = 1
+style "default" {
+ xthickness = 2
+ ythickness = 2
+ GtkWidget::focus-line-width = 1
+ GtkWidget::focus-padding = 1
+ GtkButton::default-border = { 0, 0, 0, 0 }
+ GtkButton::inner-border = { 7, 7, 4, 4 }
+ GtkRange::trough-border = 0
+ GtkRange::slider-width = 12
+ GtkScrollbar::has-backward-stepper = 0
+ GtkScrollbar::has-forward-stepper = 0
+ fg[NORMAL] = @fg_color
+ fg[PRELIGHT] = @fg_color
+ fg[ACTIVE] = @selected_fg_color
+ fg[SELECTED] = @selected_fg_color
+ fg[INSENSITIVE] = "#8892c4"
+ bg[NORMAL] = @bg_color
+ bg[PRELIGHT] = shade(1.18, @bg_color)
+ bg[ACTIVE] = @selected_bg_color
+ bg[SELECTED] = @selected_bg_color
+ bg[INSENSITIVE] = shade(0.92, @bg_color)
+ base[NORMAL] = @base_color
+ base[PRELIGHT] = @selected_bg_color
+ base[ACTIVE] = @selected_bg_color
+ base[SELECTED] = @selected_bg_color
+ base[INSENSITIVE] = @bg_color
+ text[NORMAL] = @text_color
+ text[PRELIGHT] = @text_color
+ text[ACTIVE] = @selected_fg_color
+ text[SELECTED] = @selected_fg_color
+ text[INSENSITIVE] = "#8892c4"
+}
+style "tooltips" { bg[NORMAL] = @tooltip_bg_color fg[NORMAL] = @tooltip_fg_color }
+style "menu" = "default" { bg[NORMAL] = shade(1.12, @bg_color) }
+class "GtkWidget" style "default"
+class "GtkMenu" style "menu"
+widget "gtk-tooltip*" style "tooltips"
+widget "gtk-tooltips" style "tooltips"

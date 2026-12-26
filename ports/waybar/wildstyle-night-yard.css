@@ -1,0 +1,53 @@
+/* Wildstyle Night Yard for Waybar. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+@define-color ws_bg #0b1026;
+@define-color ws_bg_alt #0f1533;
+@define-color ws_surface #141b3f;
+@define-color ws_border #2e3b78;
+@define-color ws_fg #f2f5ff;
+@define-color ws_muted #8892c4;
+@define-color ws_accent #c6ff3d;
+@define-color ws_accent2 #ff3d9e;
+@define-color ws_accent_fg #0b1026;
+@define-color ws_red #ff3d9e;
+@define-color ws_green #c6ff3d;
+@define-color ws_yellow #ffd84d;
+@define-color ws_blue #5b8cff;
+@define-color ws_magenta #a45cff;
+@define-color ws_cyan #22e6f2;
+@define-color ws_orange #ff7a45;
+@define-color ws_ink #05070f;
+@define-color ws_line_hot #4655a8;
+
+* {
+    font-family: "Poppins", "Symbols Nerd Font", "JetBrainsMono Nerd Font", "Font Awesome 6 Free",
+                 "Font Awesome 6 Brands", "FontAwesome", sans-serif;
+    font-size: 13px;
+    min-height: 0;
+    border: none;
+    border-radius: 0;
+}
+tooltip { background: @ws_bg_alt; border: 1px solid @ws_border; border-radius: 12px; }
+tooltip label { color: @ws_fg; }
+#workspaces button { color: @ws_muted; padding: 0 9px; margin: 3px 2px; border-radius: 10px; background: transparent; }
+#workspaces button:hover { background: alpha(@ws_accent, 0.15); color: @ws_fg; box-shadow: none; }
+#workspaces button.active, #workspaces button.focused { color: @ws_accent_fg; background: @ws_accent; }
+#workspaces button.urgent { color: @ws_bg; background: @ws_red; }
+#clock, #battery, #cpu, #memory, #temperature, #backlight, #network, #pulseaudio, #wireplumber, #bluetooth,
+#tray, #idle_inhibitor, #custom-power, #mpris, #language, #window, #disk { padding: 0 11px; color: @ws_fg; }
+#clock { color: @ws_accent; font-weight: bold; }
+#battery.charging { color: @ws_green; }
+#battery.warning:not(.charging) { color: @ws_yellow; }
+#battery.critical:not(.charging) { color: @ws_red; }
+#network.disconnected, #pulseaudio.muted, #wireplumber.muted { color: @ws_muted; }
+#custom-power { color: @ws_red; }
+
+window#waybar { background: transparent; color: #f2f5ff; font-feature-settings: "lnum"; }
+.modules-left, .modules-center, .modules-right { background: #0f1533; color: #f2f5ff; border: 2px solid #d6dae5; border-radius: 6px 18px 7px 20px; box-shadow: 4px 4px 0 #ff3d9e; }
+#workspaces button:hover { background: #c6ff3d; color: #05070f; }
+#workspaces button.active, #workspaces button.focused { background: #c6ff3d; color: #05070f; font-weight: 700; border-radius: 4px 12px 5px 14px; box-shadow: 3px 3px 0 #ff3d9e; }
+#workspaces button.urgent { background: #ff3d9e; color: #000000; }
+tooltip { background: #f8faff; color: #05070f; border: 2px solid #05070f; border-radius: 3px 10px 4px 11px; box-shadow: none; font-weight: 700; }
+.modules-left, .modules-center, .modules-right { padding: 2px 10px; margin: 6px 10px 12px 10px; }
+#workspaces button.active label, #workspaces button.focused label { color: inherit; }
+tooltip label { color: inherit; }
+#clock { font-family: "Sedgwick Ave Display"; font-size: 16px; }

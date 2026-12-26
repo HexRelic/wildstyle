@@ -1,0 +1,13 @@
+[SddmGreeterTheme]
+Name=Wildstyle Night Yard
+Description=The train yard, with a login card
+Author=HexRelic
+Copyright=(c) 2026 HexRelic
+License=MIT
+Type=sddm-theme
+Version=1.0
+Website=https://github.com/HexRelic/wildstyle
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=wildstyle-night-yard
+Theme-API=2.0

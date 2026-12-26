@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=Wildstyle Chrome Wall
+Description=The train yard and a ring of paint dots
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/wildstyle-chrome-wall
+ScriptFile=/usr/share/plymouth/themes/wildstyle-chrome-wall/wildstyle-chrome-wall.script

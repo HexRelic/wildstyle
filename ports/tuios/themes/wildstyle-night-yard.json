@@ -1,0 +1,53 @@
+{
+  "id": "wildstyle-night-yard",
+  "display_name": "Wildstyle Night Yard",
+  "fg": "#f2f5ff",
+  "bg": "#0b1026",
+  "cursor": "#ff3d9e",
+  "black": "#1a2350",
+  "bright_black": "#4655a8",
+  "red": "#ff3d9e",
+  "bright_red": "#ff7a45",
+  "green": "#c6ff3d",
+  "bright_green": "#3bf0a5",
+  "yellow": "#ffd84d",
+  "bright_yellow": "#ffe27a",
+  "blue": "#5b8cff",
+  "bright_blue": "#8fb0ff",
+  "purple": "#a45cff",
+  "bright_purple": "#c08cff",
+  "cyan": "#22e6f2",
+  "bright_cyan": "#7df3fa",
+  "white": "#b9c3e8",
+  "bright_white": "#f2f5ff",
+  "chrome": {
+    "accent": "#c6ff3d",
+    "accent_bright": "#ff3d9e",
+    "success": "#c6ff3d",
+    "warning": "#ffd84d",
+    "error": "#ff3d9e",
+    "info": "#5b8cff",
+    "canvas": "#0b1026",
+    "panel": "#0f1533",
+    "card": "#141b3f",
+    "surface": "#141b3f",
+    "rule": "#2e3b78",
+    "border": {
+      "unfocused": "#2e3b78",
+      "copy": "#ffd84d",
+      "multifocus": "#ff3d9e"
+    },
+    "status": {
+      "attention": "#ffd84d",
+      "busy": "#ff3d9e"
+    },
+    "dots": {
+      "close": "#ff3d9e",
+      "minimize": "#ffd84d",
+      "zoom": "#c6ff3d"
+    },
+    "dock": {
+      "ground": "#0f1533"
+    }
+  }
+}

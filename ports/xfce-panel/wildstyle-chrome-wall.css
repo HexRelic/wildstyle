@@ -1,0 +1,9 @@
+/* Wildstyle Chrome Wall for the Xfce panel and Whisker Menu. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+.xfce4-panel button { border-radius: 12px; border: none; box-shadow: none; }
+.xfce4-panel button:hover { background-color: rgba(68, 105, 0, 0.14); }
+.xfce4-panel button:checked, .xfce4-panel button:active { background-color: rgba(68, 105, 0, 0.24); box-shadow: inset 0 -2px #446900; }
+.xfce4-panel .tasklist button:checked { color: #14183a; }
+#whiskermenu-window { background-color: #e9edfb; border: 1px solid #c6cfec; border-radius: 14px; }
+#whiskermenu-window entry { background-color: #e1e7f8; color: #14183a; border-radius: 12px; border: 1px solid #c6cfec; }
+#whiskermenu-window treeview:selected, #whiskermenu-window button:checked { background-color: #446900; color: #ffffff; border-radius: 12px; }
+#whiskermenu-window button:hover { background-color: rgba(68, 105, 0, 0.14); border-radius: 12px; }

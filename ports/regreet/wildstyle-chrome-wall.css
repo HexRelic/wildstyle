@@ -1,0 +1,11 @@
+/* Wildstyle Chrome Wall for ReGreet. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+window { background-color: #f7f9ff; color: #14183a; }
+frame.background { background-color: rgba(247, 249, 255, 0.90); color: #14183a; border: 1px solid #c6cfec; border-radius: 20px; }
+entry, passwordentry, combobox button, button { background-image: none; background-color: #e1e7f8; color: #14183a;
+  border: 1px solid #c6cfec; border-radius: 12px; box-shadow: none; text-shadow: none; }
+entry:focus-within, passwordentry:focus-within { border-color: #446900; outline: 2px solid rgba(68, 105, 0, 0.60); outline-offset: -1px; }
+button:hover { background-color: #ccd6f3; }
+button.suggested-action { background-color: #446900; color: #ffffff; border-color: #446900; }
+button.destructive-action { background-color: #b3005e; color: #ffffff; border-color: #b3005e; }
+popover contents, popover arrow { background-color: #e9edfb; color: #14183a; border-color: #c6cfec; }
+infobar, infobar > revealer > box { background-color: #e9edfb; color: #14183a; }

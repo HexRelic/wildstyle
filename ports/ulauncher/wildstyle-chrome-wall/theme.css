@@ -1,0 +1,24 @@
+/* Wildstyle Chrome Wall for Ulauncher. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+.app { font-family: Poppins, sans-serif; color: #14183a; background-color: rgba(225, 231, 248, 1.00); border: 2px solid #14183a;
+        border-radius: 16px; box-shadow: 0 3px 14px rgba(0, 0, 0, 0.45); }
+.input { font-size: 170%; padding: 5px 0 5px 9px; color: #14183a; caret-color: #e00077; background: none; border: none; box-shadow: none; }
+.input selection { background-color: #d7f59a; color: #14183a; }
+.item-box { border-radius: 12px; }
+.item-name, .item-text, .item-shortcut { color: inherit; }
+.item-name { font-size: 120%; }
+.item-descr { font-size: 80%; opacity: 0.8; }
+.item-shortcut { opacity: 0.7; }
+.small-result-item .item-name { font-size: 100%; }
+.selected.item-box { background-color: #446900; color: #ffffff; }
+.prefs-btn { border-radius: 12px; opacity: 0.8; background: none; border: none; box-shadow: none; }
+.prefs-btn:hover { background-color: alpha(#14183a, 0.2); }
+.no-window-shadow { margin: -20px; }
+.app { background: #e1e7f8; color: #14183a; border: 2px solid #14183a; border-radius: 6px 18px 7px 20px; box-shadow: 5px 5px 0 #ce5996; padding: 8px; }
+.input { background: #e1e7f8; color: #14183a; border: 2px solid #14183a; border-radius: 3px 10px 4px 12px; box-shadow: none; outline: none; }
+.input:focus { box-shadow: 3px 3px 0 #446900; }
+.item-box { border-radius: 4px 12px 5px 14px; }
+.selected.item-box { background: #446900; color: #ffffff; font-weight: 700; border-radius: 4px 12px 5px 14px; }
+.app { border-style: solid; border-color: transparent; border-width: 7px 12px 12px 7px; border-radius: 0; box-shadow: none; padding: 6px; border-image: url("frame.png") 40 50 50 40 / 20px 25px 25px 20px stretch; background-clip: padding-box; }
+.input { padding: 8px 12px; margin: 4px; }
+.item-box { margin: 1px 8px; }
+.input selection { background-color: #7e5a00; color: #ffffff; }

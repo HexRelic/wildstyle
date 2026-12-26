@@ -1,0 +1,45 @@
+# Wildstyle Chrome Wall for Starship. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+add_newline = true
+palette = "wildstyle_chrome_wall"
+format = "$directory$git_branch$fill$status$line_break$character"
+
+[username]
+show_always = true
+format = ""
+
+[time]
+disabled = true
+time_format = "%-j"
+format = ""
+
+[directory]
+truncation_length = 4
+truncate_to_repo = false
+format = "[ ✶ $path ](bold fg:#ffffff bg:#446900)"
+
+[git_branch]
+format = "[ $branch ](bold fg:#ffffff bg:#b3005e)"
+
+[fill]
+symbol = " "
+
+[status]
+disabled = false
+format = "[ buffed, $status ](bold fg:#0b1026 bg:#ffffff)"
+
+[character]
+success_symbol = "[➤](bold fg:#b3005e)"
+error_symbol = "[✗](bold fg:#b3005e)"
+vimcmd_symbol = "[➤](bold fg:#b3005e)"
+
+[palettes.wildstyle_chrome_wall]
+bg = "#f7f9ff"
+surface = "#e1e7f8"
+fg = "#14183a"
+muted = "#464f80"
+accent = "#446900"
+accent2 = "#b3005e"
+red = "#b3005e"
+green = "#446900"
+yellow = "#7e5a00"
+blue = "#2549c9"

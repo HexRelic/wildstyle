@@ -1,0 +1,4 @@
+/* Wildstyle Night Yard for Firefox's own pages. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+@-moz-document url("about:newtab"), url("about:home"), url("about:blank"), url("about:privatebrowsing") {
+  body, html { background-color: #0b1026 !important; color: #f2f5ff !important; }
+}

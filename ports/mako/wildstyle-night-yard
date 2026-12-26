@@ -1,0 +1,14 @@
+# Wildstyle Night Yard for mako. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+font=Poppins 11
+background-color=#141b3fff
+text-color=#f2f5ff
+border-color=#d6dae5
+border-size=2
+border-radius=12
+padding=12
+margin=12
+width=360
+progress-color=over #141b3f
+
+[urgency=critical]
+border-color=#ff3d9e

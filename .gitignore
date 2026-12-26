@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+# build output
+/dist/
+
+# editors and OS clutter
+.vscode/
+.idea/
+*.swp
+.DS_Store

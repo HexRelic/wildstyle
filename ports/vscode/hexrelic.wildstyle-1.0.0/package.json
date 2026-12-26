@@ -1,0 +1,34 @@
+{
+  "name": "wildstyle",
+  "displayName": "Wildstyle",
+  "description": "Graffiti paint on a night wall and on a chrome one: Wildstyle Night Yard and Wildstyle Chrome Wall.",
+  "version": "1.0.0",
+  "publisher": "hexrelic",
+  "license": "MIT",
+  "homepage": "https://github.com/HexRelic/wildstyle",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HexRelic/wildstyle.git",
+    "directory": "ports/vscode"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Wildstyle Night Yard",
+        "uiTheme": "vs-dark",
+        "path": "./themes/wildstyle-night-yard-color-theme.json"
+      },
+      {
+        "label": "Wildstyle Chrome Wall",
+        "uiTheme": "vs",
+        "path": "./themes/wildstyle-chrome-wall-color-theme.json"
+      }
+    ]
+  }
+}

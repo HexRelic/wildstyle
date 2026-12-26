@@ -1,0 +1,103 @@
+{
+  "manifest_version": 3,
+  "name": "Wildstyle Night Yard",
+  "version": "1.0.0",
+  "description": "Wildstyle Night Yard for Chromium browsers, by HexRelic. MIT License.",
+  "theme": {
+    "colors": {
+      "frame": [
+        15,
+        21,
+        51
+      ],
+      "frame_inactive": [
+        15,
+        21,
+        51
+      ],
+      "frame_incognito": [
+        8,
+        11,
+        26
+      ],
+      "toolbar": [
+        20,
+        27,
+        63
+      ],
+      "toolbar_text": [
+        242,
+        245,
+        255
+      ],
+      "toolbar_button_icon": [
+        242,
+        245,
+        255
+      ],
+      "tab_text": [
+        242,
+        245,
+        255
+      ],
+      "tab_background_text": [
+        136,
+        146,
+        196
+      ],
+      "tab_background_text_inactive": [
+        136,
+        146,
+        196
+      ],
+      "bookmark_text": [
+        242,
+        245,
+        255
+      ],
+      "background_tab": [
+        15,
+        21,
+        51
+      ],
+      "background_tab_inactive": [
+        15,
+        21,
+        51
+      ],
+      "ntp_background": [
+        11,
+        16,
+        38
+      ],
+      "ntp_text": [
+        242,
+        245,
+        255
+      ],
+      "ntp_link": [
+        198,
+        255,
+        61
+      ],
+      "omnibox_background": [
+        11,
+        16,
+        38
+      ],
+      "omnibox_text": [
+        242,
+        245,
+        255
+      ],
+      "button_background": [
+        20,
+        27,
+        63
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "bottom"
+    }
+  }
+}

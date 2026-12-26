@@ -1,0 +1,39 @@
+// Wildstyle Chrome Wall for Plymouth. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+Window.SetBackgroundTopColor(1.000, 1.000, 1.000);
+Window.SetBackgroundBottomColor(0.969, 0.976, 1.000);
+bg = Image("background.png");
+scale = Math.Max(Window.GetWidth() / bg.GetWidth(), Window.GetHeight() / bg.GetHeight());
+bg_sprite = Sprite(bg.Scale(bg.GetWidth() * scale, bg.GetHeight() * scale));
+bg_sprite.SetX(Window.GetX() + Window.GetWidth() / 2 - bg.GetWidth() * scale / 2);
+bg_sprite.SetY(Window.GetY() + Window.GetHeight() / 2 - bg.GetHeight() * scale / 2);
+bg_sprite.SetZ(-100);
+dot = Image("dot.png");
+for (i = 0; i < 12; i++) { dots[i] = Sprite(dot); }
+t = 0;
+fun refresh_callback() {
+  t++;
+  cx = Window.GetX() + Window.GetWidth() / 2;
+  cy = Window.GetY() + Window.GetHeight() * 0.72;
+  for (i = 0; i < 12; i++) {
+    a = i / 12 * 2 * Math.Pi;
+    dots[i].SetX(cx + Math.Cos(a) * 28 - dot.GetWidth() / 2);
+    dots[i].SetY(cy + Math.Sin(a) * 28 - dot.GetHeight() / 2);
+    phase = (t / 4 - i) % 12;
+    if (phase < 0) phase += 12;
+    dots[i].SetOpacity(1 - phase / 12);
+  }
+}
+Plymouth.SetRefreshFunction(refresh_callback);
+prompt = Sprite(); box = Sprite();
+fun display_password_callback(text, bullets) {
+  s = text;
+  for (i = 0; i < bullets; i++) s += " *";
+  img = Image.Text(s, 0.078, 0.094, 0.227);
+  prompt.SetImage(img);
+  prompt.SetX(Window.GetX() + Window.GetWidth() / 2 - img.GetWidth() / 2);
+  prompt.SetY(Window.GetY() + Window.GetHeight() * 0.82);
+  prompt.SetOpacity(1);
+}
+fun display_normal_callback() { prompt.SetOpacity(0); }
+Plymouth.SetDisplayPasswordFunction(display_password_callback);
+Plymouth.SetDisplayNormalFunction(display_normal_callback);

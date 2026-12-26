@@ -1,0 +1,65 @@
+# Wildstyle Chrome Wall for Alacritty. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+[colors.primary]
+background = "#f7f9ff"
+foreground = "#14183a"
+
+[colors.cursor]
+text = "#f7f9ff"
+cursor = "#e00077"
+
+[colors.selection]
+text = "#14183a"
+background = "#d7f59a"
+
+[colors.normal]
+black = "#14183a"
+red = "#b3005e"
+green = "#446900"
+yellow = "#7e5a00"
+blue = "#2549c9"
+magenta = "#6b2ecf"
+cyan = "#08657b"
+white = "#464f80"
+
+[colors.bright]
+black = "#5a6394"
+red = "#b23a00"
+green = "#0a6e4a"
+yellow = "#d19a00"
+blue = "#3160e8"
+magenta = "#7a34e0"
+cyan = "#0fa3b8"
+white = "#0b1026"
+
+[colors.dim]
+black = "#63677f"
+red = "#cb5796"
+green = "#839b59"
+yellow = "#a89259"
+blue = "#6e87dc"
+magenta = "#9c75e0"
+cyan = "#5c99a9"
+white = "#848aac"
+
+[colors.vi_mode_cursor]
+text = "#ffffff"
+cursor = "#446900"
+
+[colors.search]
+matches = { foreground = "#000000", background = "#cdc1a6" }
+focused_match = { foreground = "#ffffff", background = "#7e5a00" }
+
+[colors.hints]
+start = { foreground = "#ffffff", background = "#446900" }
+end = { foreground = "#14183a", background = "#e1e7f8" }
+
+[colors.footer_bar]
+foreground = "#14183a"
+background = "#e1e7f8"
+
+[colors.line_indicator]
+foreground = "#ffffff"
+background = "#446900"
+
+[bell]
+color = "#446900"

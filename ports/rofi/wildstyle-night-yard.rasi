@@ -1,0 +1,37 @@
+/* Wildstyle Night Yard for Rofi. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle */
+configuration {
+    show-icons: true;
+    drun-display-format: "{name}";
+    display-drun: "  Apps";
+    display-run: "  Run";
+    display-window: "  Windows";
+}
+* {
+    bg: #0b1026ff;
+    bg-alt: #0f1533ff;
+    surface: #141b3f;
+    fg: #f2f5ff;
+    muted: #8892c4;
+    accent: #c6ff3d;
+    accent2: #ff3d9e;
+    accent-fg: #0b1026;
+    ink: #05070f;
+    border-col: #2e3b78;
+    urgent: #ff3d9e;
+    font: "Poppins 12";
+    background-color: transparent;
+    text-color: @fg;
+}
+element-text, element-icon { background-color: transparent; text-color: inherit; vertical-align: 0.5; }
+
+window { width: 620px; location: center; anchor: center; border: 2px; border-color: #d6dae5; border-radius: 6px 18px 7px 20px; background-color: #141b3f; }
+mainbox { padding: 20px 22px; spacing: 14px; children: [ textbox-title, inputbar, listview ]; }
+textbox-title { expand: false; str: "Wildstyle"; font: "Sedgwick Ave Display 26"; text-color: #ff3d9e; }
+inputbar { padding: 10px 16px; spacing: 12px; children: [ prompt, entry ]; border: 2px; border-color: #d6dae5; border-radius: 3px 10px 4px 12px; background-color: #0f1533; }
+prompt { text-color: #c6ff3d; }
+entry { placeholder: "what goes up tonight?"; placeholder-color: #8892c4; text-color: #f2f5ff; }
+listview { lines: 8; spacing: 5px; scrollbar: false; fixed-height: false; dynamic: true; }
+element { padding: 8px 14px; spacing: 12px; border-radius: 4px 12px 5px 14px; }
+element normal.normal, element alternate.normal { text-color: #f2f5ff; }
+element selected.normal { background-color: #c6ff3d; text-color: #05070f; border: 0 4px 4px 0; border-color: #ff3d9e; }
+element-icon { size: 28px; }

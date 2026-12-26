@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<style-scheme id="wildstyle-night-yard" name="Wildstyle Night Yard" version="1.0" kind="dark">
+  <author>HexRelic</author>
+  <description>Wildstyle Night Yard - generated locally</description>
+  <metadata><property name="variant">dark</property></metadata>
+  <style name="text" foreground="#f2f5ff" background="#0b1026"/>
+  <style name="selection" foreground="#f2f5ff" background="#2a3570"/>
+  <style name="selection-unfocused" foreground="#f2f5ff" background="#141b3f"/>
+  <style name="cursor" foreground="#ff3d9e"/>
+  <style name="secondary-cursor" foreground="#ff3d9e"/>
+  <style name="current-line" background="#141b3f"/>
+  <style name="line-numbers" foreground="#50587d" background="#0b1026"/>
+  <style name="current-line-number" foreground="#c6ff3d" background="#141b3f" bold="true"/>
+  <style name="right-margin" foreground="#2e3b78" background="#0f1533"/>
+  <style name="bracket-match" foreground="#c6ff3d" background="#141b3f" bold="true"/>
+  <style name="bracket-mismatch" foreground="#ff3d9e" bold="true"/>
+  <style name="search-match" foreground="#0b1026" background="#ffd84d"/>
+  <style name="draw-spaces" foreground="#2e3b78"/>
+  <style name="background-pattern" background="#0f1533"/>
+  <style name="def:comment" foreground="#8892c4" italic="true"/>
+  <style name="def:shebang" foreground="#8892c4" bold="true"/>
+  <style name="def:doc-comment-element" foreground="#8892c4" bold="true"/>
+  <style name="def:constant" foreground="#ff7a45"/>
+  <style name="def:string" foreground="#c6ff3d"/>
+  <style name="def:special-char" foreground="#c6ff3d"/>
+  <style name="def:number" foreground="#ff7a45"/>
+  <style name="def:boolean" foreground="#ff7a45"/>
+  <style name="def:identifier" foreground="#f2f5ff"/>
+  <style name="def:function" foreground="#5b8cff"/>
+  <style name="def:statement" foreground="#a45cff"/>
+  <style name="def:keyword" foreground="#a45cff"/>
+  <style name="def:operator" foreground="#22e6f2"/>
+  <style name="def:type" foreground="#ffd84d"/>
+  <style name="def:preprocessor" foreground="#ff3d9e"/>
+  <style name="def:builtin" foreground="#22e6f2"/>
+  <style name="def:special-constant" foreground="#ff7a45"/>
+  <style name="def:note" foreground="#0b1026" background="#ffd84d" bold="true"/>
+  <style name="def:error" foreground="#ff3d9e" bold="true"/>
+  <style name="def:warning" foreground="#ffd84d"/>
+  <style name="def:net-address" foreground="#ff3d9e" underline="true"/>
+  <style name="def:heading" foreground="#c6ff3d" bold="true"/>
+  <style name="def:emphasis" italic="true"/>
+  <style name="def:strong-emphasis" bold="true"/>
+  <style name="def:inline-code" foreground="#c6ff3d"/>
+  <style name="def:link-text" foreground="#ff3d9e"/>
+  <style name="def:insertion" foreground="#c6ff3d"/>
+  <style name="def:deletion" foreground="#ff3d9e"/>
+  <style name="diff:added-line" foreground="#c6ff3d"/>
+  <style name="diff:removed-line" foreground="#ff3d9e"/>
+  <style name="diff:location" foreground="#ff3d9e"/>
+</style-scheme>

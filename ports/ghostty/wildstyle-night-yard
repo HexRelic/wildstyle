@@ -1,0 +1,24 @@
+# Wildstyle Night Yard for Ghostty. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+palette = 0=#1a2350
+palette = 1=#ff3d9e
+palette = 2=#c6ff3d
+palette = 3=#ffd84d
+palette = 4=#5b8cff
+palette = 5=#a45cff
+palette = 6=#22e6f2
+palette = 7=#b9c3e8
+palette = 8=#4655a8
+palette = 9=#ff7a45
+palette = 10=#3bf0a5
+palette = 11=#ffe27a
+palette = 12=#8fb0ff
+palette = 13=#c08cff
+palette = 14=#7df3fa
+palette = 15=#f2f5ff
+background = #0b1026
+foreground = #f2f5ff
+cursor-color = #ff3d9e
+cursor-text = #0b1026
+selection-background = #2a3570
+selection-foreground = #f2f5ff
+unfocused-split-fill = #070a17

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/HexRelic/wildstyle/security/advisories/new
+    about: Please report vulnerabilities privately through the repository's Security tab, not in a public issue.
+  - name: Privacy or legal request
+    url: https://github.com/HexRelic/wildstyle/blob/main/docs/legal/LEGAL-NOTICE.md#contact
+    about: For anything private (data requests, legal questions), use the contact address in the legal notice instead of an issue.

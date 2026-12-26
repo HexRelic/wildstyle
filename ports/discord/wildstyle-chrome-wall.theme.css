@@ -1,0 +1,22 @@
+/**
+ * @name Wildstyle Chrome Wall
+ * @author HexRelic
+ * @description Wildstyle Chrome Wall: colours for Discord. MIT License
+ * @source https://github.com/HexRelic/wildstyle
+ * @version 1.0.0
+ */
+:root, .theme-dark, .theme-light, .visual-refresh {
+  --background-primary: #f7f9ff; --background-secondary: #e9edfb; --background-secondary-alt: #e9edfb;
+  --background-tertiary: #ffffff; --background-floating: #e9edfb;
+  --background-base-lowest: #ffffff; --background-base-lower: #e9edfb; --background-base-low: #e9edfb;
+  --background-surface-high: #e1e7f8; --background-surface-higher: #e1e7f8;
+  --background-surface-highest: #ccd6f3;
+  --background-modifier-hover: rgba(68, 105, 0, 0.08); --background-modifier-selected: rgba(68, 105, 0, 0.16);
+  --background-modifier-accent: #c6cfec; --channeltextarea-background: #e1e7f8;
+  --text-normal: #14183a; --text-default: #14183a; --text-muted: #464f80; --header-primary: #14183a;
+  --header-secondary: #464f80; --text-link: #b3005e; --interactive-normal: #464f80;
+  --interactive-hover: #14183a; --interactive-active: #446900; --channels-default: #464f80;
+  --brand-experiment: #446900; --brand-500: #446900; --brand-560: #5e9200;
+  --button-filled-brand-background: #446900; --scrollbar-thin-thumb: #c6cfec;
+  --scrollbar-auto-thumb: #c6cfec; --border-subtle: #c6cfec;
+}

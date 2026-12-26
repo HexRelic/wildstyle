@@ -1,0 +1,26 @@
+[Icon Theme]
+Name=Wildstyle-Chrome-Wall
+Comment=Folders and files as throw-ups, by HexRelic (MIT)
+Inherits=Adwaita,hicolor
+Directories=places,mimetypes,symbolic
+
+[places]
+Size=96
+MinSize=16
+MaxSize=1024
+Type=Scalable
+Context=Places
+
+[mimetypes]
+Size=96
+MinSize=16
+MaxSize=1024
+Type=Scalable
+Context=MimeTypes
+
+[symbolic]
+Size=16
+MinSize=8
+MaxSize=512
+Type=Scalable
+Context=Actions

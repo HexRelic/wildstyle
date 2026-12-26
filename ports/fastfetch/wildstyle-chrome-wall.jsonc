@@ -1,0 +1,110 @@
+// Wildstyle Chrome Wall for Fastfetch. Copyright (c) 2026 HexRelic. MIT License. https://github.com/HexRelic/wildstyle
+{
+  "logo": {
+    "color": {
+      "1": "38;2;68;105;0",
+      "2": "38;2;179;0;94"
+    },
+    "padding": {
+      "top": 1,
+      "right": 3
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "color": {
+      "keys": "38;2;68;105;0",
+      "title": "38;2;179;0;94",
+      "output": "38;2;20;24;58",
+      "separator": "38;2;198;207;236"
+    },
+    "key": {
+      "width": 16
+    }
+  },
+  "modules": [
+    "title",
+    {
+      "type": "custom",
+      "format": "┌────────────────────────────────────────────┐",
+      "outputColor": "38;2;198;207;236"
+    },
+    {
+      "type": "os",
+      "key": "│  OS",
+      "keyColor": "38;2;68;105;0"
+    },
+    {
+      "type": "kernel",
+      "key": "│  Kernel",
+      "keyColor": "38;2;179;0;94"
+    },
+    {
+      "type": "packages",
+      "key": "│ 󰏖 Packages",
+      "keyColor": "38;2;37;73;201"
+    },
+    {
+      "type": "shell",
+      "key": "│  Shell",
+      "keyColor": "38;2;107;46;207"
+    },
+    {
+      "type": "de",
+      "key": "│  DE",
+      "keyColor": "38;2;8;101;123"
+    },
+    {
+      "type": "wm",
+      "key": "│  WM",
+      "keyColor": "38;2;68;105;0"
+    },
+    {
+      "type": "theme",
+      "key": "│ 󰉼 Theme",
+      "keyColor": "38;2;68;105;0"
+    },
+    {
+      "type": "icons",
+      "key": "│ 󰀻 Icons",
+      "keyColor": "38;2;179;0;94"
+    },
+    {
+      "type": "font",
+      "key": "│  Font",
+      "keyColor": "38;2;37;73;201"
+    },
+    {
+      "type": "terminal",
+      "key": "│  Terminal",
+      "keyColor": "38;2;107;46;207"
+    },
+    {
+      "type": "cpu",
+      "key": "│  CPU",
+      "keyColor": "38;2;8;101;123"
+    },
+    {
+      "type": "gpu",
+      "key": "│ 󰍛 GPU",
+      "keyColor": "38;2;68;105;0"
+    },
+    {
+      "type": "memory",
+      "key": "│  Memory",
+      "keyColor": "38;2;68;105;0"
+    },
+    {
+      "type": "uptime",
+      "key": "│ 󰅐 Uptime",
+      "keyColor": "38;2;179;0;94"
+    },
+    {
+      "type": "custom",
+      "format": "└────────────────────────────────────────────┘",
+      "outputColor": "38;2;198;207;236"
+    },
+    "break",
+    "colors"
+  ]
+}
