@@ -110,7 +110,9 @@ The Obsidian port is the one everything else follows, and the only finished one 
 
 Clone the repository and open the folder of your app in [ports/](ports/): its README has the steps. Most ports are one file to copy and one line to add. To do the whole desktop at once, use [LinuxRicer](#the-whole-desktop-in-one-click).
 
-**Obsidian.** The theme folder must be called exactly `Wildstyle`, because Obsidian matches it against the name in `manifest.json`.
+**Obsidian.** Wildstyle is in [Obsidian's directory](https://community.obsidian.md/themes/wildstyle): open Settings, Appearance, Themes, **Manage**, search for **Wildstyle** and install it. Updates come the same way.
+
+To install it by hand, copy two files into your vault. The theme folder must be called exactly `Wildstyle`, because Obsidian matches it against the name in `manifest.json`.
 
 ```bash
 git clone https://github.com/HexRelic/wildstyle
@@ -124,7 +126,9 @@ mkdir -p "/path/to/vault/.obsidian/themes/Wildstyle"
 cp wildstyle/ports/obsidian/theme.css wildstyle/ports/obsidian/manifest.json "/path/to/vault/.obsidian/themes/Wildstyle/"
 ```
 
-Then pick it in Settings, Appearance, Themes. Tuning knobs, opt-in classes and fonts are explained in the [Obsidian port's README](ports/obsidian/README.md).
+Then pick it in Settings, Appearance, Themes.
+
+Tuning knobs, opt-in classes and fonts are explained in the [Obsidian port's README](ports/obsidian/README.md).
 
 **The palette in other tools.** The [palette](palette/) folder has the colours ready to use:
 

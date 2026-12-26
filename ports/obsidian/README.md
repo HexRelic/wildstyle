@@ -28,6 +28,10 @@ Everything is a CSS gradient. No stylesheet imports, no font downloads, no image
 
 ## Install
 
+**From Obsidian:** Wildstyle is in [Obsidian's directory](https://community.obsidian.md/themes/wildstyle). Open Settings, Appearance, Themes, **Manage**, search for **Wildstyle** and install it. It updates from there too.
+
+**By hand:**
+
 1. Create the folder `<your vault>/.obsidian/themes/Wildstyle/`.
 2. Copy `theme.css` and `manifest.json` from this folder into it.
 3. Settings, Appearance, Themes: pick **Wildstyle**.
